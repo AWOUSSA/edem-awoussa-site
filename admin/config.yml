@@ -1,0 +1,33 @@
+backend:
+  name: github
+  repo: AWOUSSA/edem-awoussa-site
+  branch: main
+media_folder: documents
+public_folder: /documents
+collections:
+  - name: documents
+    label: Documents
+    files:
+      - name: liste
+        label: Mes documents
+        file: documents/docs.json
+        fields:
+          - label: Documents
+            name: documents
+            widget: list
+            summary: "{{titre}}"
+            fields:
+              - label: Rubrique
+                name: cat
+                widget: select
+                options:
+                  - { label: "Mémoire de master", value: memoire }
+                  - { label: "Thèse", value: these }
+                  - { label: "Article", value: article }
+                  - { label: "Communication", value: comm }
+                  - { label: "Colloque", value: colloque }
+                  - { label: "Stage", value: stage }
+              - { label: "Titre", name: titre, widget: string }
+              - { label: "Informations (revue, colloque, lieu, année)", name: info, widget: string, required: false }
+              - { label: "Fichier PDF", name: fichier, widget: file }
+              - { label: "Taille (ex. 1,2 Mo)", name: taille, widget: string, required: false }
