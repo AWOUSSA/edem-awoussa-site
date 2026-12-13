@@ -31,3 +31,52 @@ collections:
               - { label: "Informations (revue, colloque, lieu, année)", name: info, widget: string, required: false }
               - { label: "Fichier PDF", name: fichier, widget: file }
               - { label: "Taille (ex. 1,2 Mo)", name: taille, widget: string, required: false }
+              - { label: "Image d'illustration (facultatif)", name: image, widget: image, required: false, hint: "Une photo de couverture, du stage ou du colloque par exemple." }
+  - name: galerie
+    label: Photos et vidéos
+    media_folder: /medias
+    public_folder: /medias
+    files:
+      - name: albums
+        label: Mes albums
+        file: medias/galerie.json
+        fields:
+          - label: Albums
+            name: albums
+            widget: list
+            add_to_top: true
+            summary: "{{titre}} ({{date}})"
+            fields:
+              - label: Rubrique
+                name: rubrique
+                widget: select
+                options:
+                  - { label: "Fêtes et traditions", value: fete }
+                  - { label: "Terrain", value: terrain }
+                  - { label: "Stage", value: stage }
+                  - { label: "Colloque", value: colloque }
+                  - { label: "Communication", value: comm }
+                  - { label: "Patrimoine", value: patrimoine }
+                  - { label: "Autre moment", value: autre }
+              - { label: "Titre", name: titre, widget: string, hint: "Ex. : Fête Ayiza à Tsévié" }
+              - { label: "Lieu", name: lieu, widget: string, required: false }
+              - { label: "Date", name: date, widget: string, required: false, hint: "Ex. : août 2025" }
+              - { label: "Texte de présentation", name: texte, widget: text, required: false }
+              - { label: "Photo de couverture (facultatif)", name: couverture, widget: image, required: false, hint: "Sinon, la première photo de l'album sera utilisée." }
+              - label: Photos
+                name: photos
+                widget: list
+                required: false
+                summary: "{{legende}}"
+                fields:
+                  - { label: "Photo", name: image, widget: image }
+                  - { label: "Légende", name: legende, widget: string, required: false }
+              - label: Vidéos
+                name: videos
+                widget: list
+                required: false
+                summary: "{{titre}}"
+                fields:
+                  - { label: "Lien YouTube, Facebook ou Instagram", name: lien, widget: string, required: false, hint: "Conseillé : mets la vidéo sur YouTube et colle le lien ici." }
+                  - { label: "Ou fichier vidéo court (MP4, moins de 20 Mo)", name: fichier, widget: file, required: false }
+                  - { label: "Titre de la vidéo", name: titre, widget: string, required: false }
