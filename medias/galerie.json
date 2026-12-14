@@ -1,1 +1,59 @@
-{"albums":[]}
+{
+  "albums": [
+    {
+      "rubrique": "stage",
+      "titre": "Stage au Musée diocésain d'Agrigente",
+      "lieu": "Agrigente, Sicile",
+      "date": "2024",
+      "texte": "Stage Erasmus+ de médiation et de valorisation du patrimoine au MUDIA : accueil des visiteurs, visites de la cathédrale San Gerlando et de ses trésors, bibliothèques anciennes.",
+      "couverture": "/medias/stage-it-02-mudia.jpg",
+      "photos": [
+        {
+          "image": "/medias/stage-it-01-gattopardo.jpg",
+          "legende": "Avec l'équipe du MUDIA, dans le magazine Gattopardo"
+        },
+        {
+          "image": "/medias/stage-it-02-mudia.jpg",
+          "legende": "Au Musée diocésain d'Agrigente (MUDIA)"
+        },
+        {
+          "image": "/medias/stage-it-03-bibliotheque.jpg",
+          "legende": "Dans la bibliothèque Lucchesiana d'Agrigente"
+        },
+        {
+          "image": "/medias/stage-it-04-manuscrits.jpg",
+          "legende": "Livres anciens et manuscrits"
+        },
+        {
+          "image": "/medias/stage-it-05-blason.jpg",
+          "legende": "Panneau de médiation : le blason du royaume de Sicile, plafond du XVIIe siècle"
+        },
+        {
+          "image": "/medias/stage-it-06-plafond.jpg",
+          "legende": "Sous le plafond peint de la cathédrale San Gerlando"
+        },
+        {
+          "image": "/medias/stage-it-07-sala-tomasi.jpg",
+          "legende": "Fiche de visite en français de la salle Tomasi"
+        },
+        {
+          "image": "/medias/stage-it-08-cle-tour.jpg",
+          "legende": "La clé de la tour de la cathédrale"
+        },
+        {
+          "image": "/medias/stage-it-09-capitale.jpg",
+          "legende": "Agrigente, capitale italienne de la culture 2025"
+        },
+        {
+          "image": "/medias/stage-it-10-vue.jpg",
+          "legende": "Vue sur la vallée et la mer depuis la vieille ville"
+        },
+        {
+          "image": "/medias/stage-it-11-scala.jpg",
+          "legende": "À la Scala dei Turchi, sur la côte d'Agrigente"
+        }
+      ],
+      "videos": []
+    }
+  ]
+}
