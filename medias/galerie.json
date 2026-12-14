@@ -51,9 +51,14 @@
         {
           "image": "/medias/stage-it-11-scala.jpg",
           "legende": "À la Scala dei Turchi, sur la côte d'Agrigente"
+        },
+        {
+          "image": "/medias/stage-it-12-nef.jpg",
+          "legende": "Les arcs et le plafond de la nef de la cathédrale"
         }
       ],
-      "videos": []
+      "videos": [],
+      "page": "stage-agrigente.html"
     }
   ]
 }
