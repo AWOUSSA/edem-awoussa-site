@@ -66,6 +66,7 @@ let albums=[];let lb,cur,idx=0;
 function sub(a){return [a.lieu,a.date].filter(Boolean).map(esc).join(' · ')}
 function card(a,i){
  const r=RUB[a.rubrique]||RUB.autre,c=cover(a),np=photos(a).length,nv=videos(a).length;
+ if(a.page)return `<a class="galb" href="${esc(a.page)}" style="--c:${r[1]};text-decoration:none"><div class="im" style="${c?`background-image:url('${esc(c)}')`:''}"><span class="tg">${esc(r[0])}</span><span class="ct"><span>Voir la page du stage</span></span></div><div class="tx"><h3>${esc(a.titre)}</h3><p>${sub(a)}</p></div></a>`;
  return `<button type="button" class="galb" data-i="${i}" style="--c:${r[1]}"><div class="im" style="${c?`background-image:url('${esc(c)}')`:''}"><span class="tg">${esc(r[0])}</span><span class="ct">${np?`<span>${np} photo${np>1?'s':''}</span>`:''}${nv?`<span>▶ ${nv} vidéo${nv>1?'s':''}</span>`:''}</span></div><div class="tx"><h3>${esc(a.titre)}</h3><p>${sub(a)}</p></div></button>`;
 }
 function soon(k){const r=RUB[k];return `<div class="galb soon"><div class="im"><svg viewBox="0 0 24 24" fill="none" stroke="${r[1]}" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg></div><div class="tx"><h3>${esc(r[0])}</h3><p>Les images de cette rubrique arrivent bientôt.</p></div></div>`}
