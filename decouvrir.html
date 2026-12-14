@@ -29,6 +29,63 @@ h2::after{content:"";display:block;width:72px;height:5px;border-radius:3px;backg
 </style>
 
 <style id="soccss">.soc{display:flex;flex-wrap:wrap;gap:10px}.soc a{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:12px;color:#fff;background:var(--grad,linear-gradient(120deg,#1565c0,#5b2a86 55%,#a63d22));transition:transform .2s}.soc a:hover{transform:translateY(-3px)}.soc svg{width:22px;height:22px}footer .soc a{width:38px;height:38px;border-radius:10px;background:#ffffff1f}footer .soc svg{width:19px;height:19px}</style>
+<style id="sobre">
+:root{--grad:#a63d22;--navy:#0f2a5c;--cream:#f6efe4}
+/* barre de navigation : unie, lisible, tout visible */
+nav{background:var(--navy)!important;box-shadow:0 1px 0 #ffffff1a}
+nav .w{min-height:56px;gap:14px}
+nav b{display:block!important;font-weight:600!important;font-size:17px;color:#fff;margin-right:8px}
+nav b a{color:#fff}
+nav .scroll{display:flex;flex-wrap:wrap;gap:2px 2px;margin-left:auto!important;overflow:visible!important;justify-content:flex-end;padding:6px 0}
+nav .scroll a{color:#fff!important;font-size:14.5px!important;padding:6px 10px!important;min-height:36px!important;border-radius:4px!important;font-weight:500}
+nav .scroll a:hover,nav .scroll a.on{background:#ffffff26!important;box-shadow:inset 0 -2px 0 #f2b632}
+@media (max-width:900px){nav b{display:none!important}nav .scroll{justify-content:center;margin:0 auto!important}}
+/* titres : plus sobres */
+h1,h2,h3{font-weight:600!important;letter-spacing:0}
+h2::after{background:#a63d22!important;height:3px!important;width:56px!important;border-radius:0!important}
+.fact strong{background:none!important;-webkit-text-fill-color:#a63d22!important;color:#a63d22!important;font-weight:600}
+.fb{border:1px solid var(--line)!important;background:var(--bg)!important;border-radius:8px!important}
+.hero h1 span{background:none!important;-webkit-text-fill-color:#f2b632!important;color:#f2b632!important}
+.btn,.hero .btn.f,.phero small{border-radius:4px!important}
+.hero .btn.f{background:#f2b632!important;box-shadow:none!important}
+.phero small{background:#f2b632!important}
+.tile{border-radius:8px!important}
+.tile::before{display:none!important}
+.part i,.eras strong,.tile h3,.card h3{font-weight:600!important}
+/* fonds : couleurs unies qui alternent */
+.geo{background:var(--cream)!important}
+.explore{background:#fff!important}
+.these{background:var(--cream)!important}
+.sites{background:#fff!important}
+.terrain{background:var(--cream)!important}
+.travaux{background:#fff!important}
+#images{background:var(--cream)!important}
+.docs{background:#fff!important}
+.parcours{background:var(--cream)!important}
+.contact{background:var(--navy)!important;color:#fff!important}
+.contact h2,.contact h3,.contact p,.contact label,.contact .lead{color:#fff!important}
+.contact h2::after{background:#f2b632!important}
+.contact .mail{color:#fff!important;border-bottom-color:#f2b632!important}
+.contact input,.contact textarea,.contact select{background:#fff!important;color:#22160f!important}
+footer{background:#0a1d40!important}
+/* page Découvrir */
+section.alt{background:var(--cream)!important}
+section.end{background:var(--navy)!important;color:#fff}
+section.end h2,section.end p{color:#fff!important}
+.band{background:#2b211b!important;border-bottom:3px solid #f2b632}
+.band li{font-size:16.5px!important;font-weight:500!important;color:#fff;padding:0 26px!important}
+.band li b{background:#f2b632!important;color:#2b211b!important;border-radius:3px!important}
+.band ul{padding:14px 0!important;animation-duration:150s!important}
+.afr{background:#2b211b!important;border-top:3px solid #f2b632}
+.afr p{font-weight:600!important}
+.afr li{font-size:16px!important;color:#fff}
+.afr li b{background:#f2b632!important;color:#2b211b!important;border-color:#f2b632!important;border-radius:3px!important}
+.afr ul{animation-duration:200s!important}
+.prize{background:#a63d22!important;border-radius:6px!important}
+.prize,.prize *{color:#fff}
+.prize b{color:#f2b632!important}
+@media (max-width:700px){nav .scroll{flex-wrap:nowrap!important;overflow-x:auto!important;justify-content:flex-start!important;-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent)}nav .scroll a{font-size:15px!important;white-space:nowrap}}
+</style>
 </head>
 <body>
 <style>
@@ -41,7 +98,7 @@ nav .scroll a:hover,nav .scroll a.on{background:#ffffff1f}
 @media(max-width:760px){nav b{display:none}nav .scroll{margin-left:0}}
 </style>
 <nav><div class="w"><b><a href="index.html" style="text-decoration:none">E. A. Awoussa</a></b><div class="scroll" id="menu">
-<a href="decouvrir.html" class="on" aria-current="page">Découvrir le Togo</a><a href="index.html#togo">Le Togo</a><a href="index.html#these">Thèse</a><a href="index.html#sites">Les deux sites</a><a href="index.html#terrain">Terrain</a><a href="index.html#travaux">Travaux</a><a href="index.html#documents">Documents</a><a href="index.html#parcours">Parcours</a><a href="index.html#contact">Contact</a>
+<a href="index.html#parcours">Mon parcours</a><a href="index.html#togo">Le Togo</a><a href="index.html#these">Thèse</a><a href="index.html#sites">Les deux sites</a><a href="index.html#terrain">Terrain</a><a href="index.html#travaux">Travaux</a><a href="index.html#documents">Documents</a><a href="decouvrir.html" class="on" aria-current="page">Découvrir le Togo</a><a href="index.html#contact">Contact</a>
 </div></div></nav>
 
 <style>
