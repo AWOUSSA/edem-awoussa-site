@@ -127,6 +127,22 @@
       ],
       "videos": [],
       "page": "stage-agrigente.html"
+    },
+    {
+      "rubrique": "autre",
+      "titre": "Salon IFTM Top Resa 2024 avec INNTO France",
+      "lieu": "Paris",
+      "date": "2024",
+      "texte": "",
+      "couverture": "/medias/iftm-2024-innto.jpg",
+      "page": "iftm-2024.html",
+      "photos": [
+        {
+          "image": "/medias/iftm-2024-innto.jpg",
+          "legende": "Avec les étudiants bénévoles sur le stand INNTO France"
+        }
+      ],
+      "videos": []
     }
   ]
 }
