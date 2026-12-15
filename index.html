@@ -19,7 +19,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Edem Augustin Awoussa", "jobTitle": "Doctorant en histoire contemporaine", "affiliation": [{"@type": "Organization", "name": "CRIHAM, Université de Poitiers"}, {"@type": "Organization", "name": "Université de Lomé"}], "email": "mailto:edem.awoussa@univ-poitiers.fr", "url": "https://edemawoussa.fr/", "knowsAbout": ["Histoire du Togo", "Histoire contemporaine", "Patrimoine", "Patrimonialisation", "Muraille de Notsè", "Fort de Bismarckburg", "Architecture coloniale", "Mémoire", "Tourisme culturel", "Médiation culturelle", "Valorisation touristique du patrimoine"], "sameAs": ["https://criham.labo.univ-poitiers.fr/membres/edem-augustin-awoussa/", "https://www.instagram.com/augustinawoussa/", "https://www.linkedin.com/in/edem-awoussa", "https://orcid.org/0009-0009-5550-2781", "https://theses.fr/s425228", "https://independent.academia.edu/EdemAWOUSSA", "https://cv.hal.science/edem-augustin-awoussa"], "alumniOf": [{"@type": "CollegeOrUniversity", "name": "IREST, Université Paris 1 Panthéon-Sorbonne"}, {"@type": "CollegeOrUniversity", "name": "Université de Lomé"}, {"@type": "CollegeOrUniversity", "name": "Université d'Angers"}], "award": "1er prix du hackathon Tech for Tourism, Cannes is Up, 2024", "identifier": {"@type": "PropertyValue", "propertyID": "ORCID", "value": "0009-0009-5550-2781"}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Manrope:wght@400;500;600;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;--bg:light-dark(#ffffff,#16110e);--ink:light-dark(#22160f,#f3e9e1);--soft:light-dark(#6b5446,#c2ab9c);--lat:#a63d22;--lat2:light-dark(#f6e4dc,#2b1a13);--ind:#2b211b;--sand:light-dark(#f4eee9,#211915);--ind2:light-dark(#f1e8e1,#f1e8e1);--sun:#f2b632;--blue:#1565c0;--blue2:#0b3d91;--sky:#eaf3fc;--grad:linear-gradient(120deg,#1565c0,#5b2a86 55%,#a63d22);--line:light-dark(#ead8ce,#3a2a22)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:light}
@@ -356,16 +356,31 @@ svg.globe{overflow:visible}.globe .orb{animation:orb 20s linear infinite}@keyfra
 .tile em{margin-top:auto;font-style:normal;font-weight:600;display:flex;gap:8px;align-items:center}
 .tile em i{font-style:normal;transition:transform .25s}.tile:hover em i{transform:translateX(6px)}
 </style>
+<style id="hand-css">
+.tiles{gap:26px;margin-top:38px}
+.tile{background:#fbf6ea!important;color:#1d2433!important;border-radius:3px!important;box-shadow:2px 3px 0 #1d243318!important;overflow:visible!important;padding:34px 24px 24px!important;transform:rotate(var(--r,0deg))}
+.tile:nth-child(1){--r:-1.2deg}.tile:nth-child(2){--r:.8deg}.tile:nth-child(3){--r:-.5deg}.tile:nth-child(4){--r:1.1deg}.tile:nth-child(5){--r:-.9deg}.tile:nth-child(6){--r:.6deg}
+.tile::after{content:"";position:absolute;inset:0;border:2px solid #1d2433;border-radius:4px 7px 5px 9px;filter:url(#crayon);pointer-events:none}
+.tile .tape{position:absolute;top:-11px;left:50%;width:84px;height:22px;margin-left:-42px;background:var(--g);opacity:.78;transform:rotate(-3deg);filter:url(#crayon)}
+.tile svg.ic{width:42px;height:42px;filter:url(#crayon)}
+.tile svg.ic *{stroke:var(--g);stroke-width:2.2}
+.tile h3{color:#1d2433}
+.tile p{opacity:.85!important}
+.tile em{font-family:"Caveat",cursive;font-size:25px;font-weight:700!important;color:var(--g);position:relative;width:max-content}
+.tile em::after{content:"";position:absolute;left:-2px;right:-4px;bottom:1px;height:3px;background:var(--g);border-radius:3px;transform:rotate(-1.5deg);filter:url(#crayon);opacity:.7}
+.tile:hover{transform:rotate(0deg) translateY(-4px)!important;box-shadow:4px 6px 0 #1d243320!important}
+</style>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="crayon"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="3.2"/></filter></svg>
 <section class="explore" id="explorer"><div class="w">
 <h2>Par où commencer ?</h2>
 <p class="lead">Le site suit le fil de ma thèse. Vous pouvez le lire dans l'ordre ou aller directement à ce qui vous intéresse.</p>
 <div class="tiles">
-<a class="tile" href="#these" style="--g:#1565c0"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><path d="M4 19V5a2 2 0 0 1 2-2h12v18H6a2 2 0 0 1-2-2zM8 7h6M8 11h6"/></svg><h3>La thèse</h3><p>Comment les murs disent le pouvoir, de 1884 à aujourd'hui.</p><em>Lire</em></a>
-<a class="tile" href="#sites" style="--g:#c4572f"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><path d="M3 20h18M5 20V9h4v11M15 20V5h4v15M9 13h6"/></svg><h3>Deux sites</h3><p>La muraille de Notsè face au fort de Bismarckburg.</p><em>Comparer</em></a>
-<a class="tile" href="#terrain" style="--g:#2e7d5b"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><h3>Le terrain</h3><p>Entretiens, archives et photographies au Togo.</p><em>Explorer</em></a>
-<a class="tile" href="#travaux" style="--g:#5b2a86"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><path d="M4 4h12l4 4v12H4zM8 12h8M8 16h5"/></svg><h3>Travaux</h3><p>Articles et communications en cours.</p><em>Découvrir</em></a>
-<a class="tile" href="decouvrir.html" style="--g:#0e7c86"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><path d="M3 20l6-12 4 7 3-5 5 10z"/><circle cx="17" cy="6" r="2"/></svg><h3>Découvrir le Togo</h3><p>Monuments, sites à visiter, fêtes et danses.</p><em>Voyager</em></a>
-<a class="tile" href="#contact" style="--g:#e0a21b"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><path d="M4 6h16v12H4zM4 7l8 6 8-6"/></svg><h3>Échanger</h3><p>Collaborations, invitations, projets patrimoniaux.</p><em>Écrire</em></a>
+<a class="tile" href="#these" style="--g:#1565c0"><span class="tape"></span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><path d="M4 19V5a2 2 0 0 1 2-2h12v18H6a2 2 0 0 1-2-2zM8 7h6M8 11h6"/></svg><h3>La thèse</h3><p>Comment les murs disent le pouvoir, de 1884 à aujourd'hui.</p><em>Lire</em></a>
+<a class="tile" href="#sites" style="--g:#c4572f"><span class="tape"></span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><path d="M3 20h18M5 20V9h4v11M15 20V5h4v15M9 13h6"/></svg><h3>Deux sites</h3><p>La muraille de Notsè face au fort de Bismarckburg.</p><em>Comparer</em></a>
+<a class="tile" href="#terrain" style="--g:#2e7d5b"><span class="tape"></span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><h3>Le terrain</h3><p>Entretiens, archives et photographies au Togo.</p><em>Explorer</em></a>
+<a class="tile" href="#travaux" style="--g:#5b2a86"><span class="tape"></span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><path d="M4 4h12l4 4v12H4zM8 12h8M8 16h5"/></svg><h3>Travaux</h3><p>Articles et communications en cours.</p><em>Découvrir</em></a>
+<a class="tile" href="decouvrir.html" style="--g:#0e7c86"><span class="tape"></span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><path d="M3 20l6-12 4 7 3-5 5 10z"/><circle cx="17" cy="6" r="2"/></svg><h3>Découvrir le Togo</h3><p>Monuments, sites à visiter, fêtes et danses.</p><em>Voyager</em></a>
+<a class="tile" href="#contact" style="--g:#e0a21b"><span class="tape"></span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><path d="M4 6h16v12H4zM4 7l8 6 8-6"/></svg><h3>Échanger</h3><p>Collaborations, invitations, projets patrimoniaux.</p><em>Écrire</em></a>
 </div></div></section>
 
 <style>
