@@ -601,7 +601,7 @@ draw();
 const form=[
 ['Doctorat en histoire contemporaine','Université de Poitiers (CRIHAM) et Université de Lomé, en cours',['poitiers','lome']],
 ['DU Épistémologie et méthodologie de la recherche en tourisme','ESTHUA · INNTO France, Université d\'Angers, 2025-2026',['angers']],
-['Master 2 Gestion et valorisation touristique du patrimoine','IREST, Université Paris 1 Panthéon-Sorbonne, 2023-2025',['paris1']],
+['Master 2 Gestion et valorisation touristique du patrimoine','IREST, Université Paris 1 Panthéon-Sorbonne, 2023-2025',['paris1'],'master2-irest.html'],
 ['Master 2 Histoire contemporaine','Université de Lomé, 2020-2022',['lome']]];
 const exp=[
 ['Médiation et valorisation du patrimoine','Musée diocésain d\'Agrigente, Sicile, stage Erasmus+, mai-août 2024','stage-agrigente.html'],
@@ -610,7 +610,7 @@ const exp=[
 ['Valorisation du château de Vendôme','Atelier de terrain pour l\'association Château de Vendôme, Master 2, novembre 2024','vendome-2024.html']];
 const row=a=>a.map(x=>`<div><b>${x[0]}</b><span>${x[1]}</span>${x[2]?`<a class="exl" href="${x[2]}">Voir mes missions et les photos →</a>`:''}</div>`).join('');
 const logoAlt={poitiers:'Université de Poitiers',lome:'Université de Lomé',angers:'INNTO, ESTHUA, Université d\'Angers',paris1:'Université Paris 1 Panthéon-Sorbonne, IREST'};
-document.getElementById('form').innerHTML=form.map(x=>`<div class="fm${x[2].length>1?' wide':''}"><div class="logos${x[2].length>1?' duo':''}">${x[2].map(l=>`<img src="logo-${l}.png" alt="${logoAlt[l]}">`).join('<i></i>')}</div><div><b>${x[0]}</b><span>${x[1]}</span></div></div>`).join('');
+document.getElementById('form').innerHTML=form.map(x=>`<div class="fm${x[2].length>1?' wide':''}"><div class="logos${x[2].length>1?' duo':''}">${x[2].map(l=>`<img src="logo-${l}.png" alt="${logoAlt[l]}">`).join('<i></i>')}</div><div><b>${x[0]}</b><span>${x[1]}</span>${x[3]?`<a class="exl" href="${x[3]}">Voir la fin de parcours et les photos →</a>`:''}</div></div>`).join('');
 document.getElementById('exp').innerHTML=row(exp);
 const lang=[['Éwé','langue maternelle',100],['Français','C2',96],['Anglais','B2',70],['Allemand','A2',35],['Italien','A1',20]];
 document.getElementById('lang').innerHTML=lang.map(l=>`<div><b>${l[0]} <span>· ${l[1]}</span></b><div class="bar"><i style="width:${l[2]}%"></i></div></div>`).join('');
