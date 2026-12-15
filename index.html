@@ -586,14 +586,14 @@ document.getElementById('steps').innerHTML=steps.map(s=>`<li><div><b>${s[0]}</b>
 const works=[
 ['article','Article en préparation','Fête, mémoire et loi : le patrimoine disputé du mur d\'Agbogbo à Notsé','La hiérarchie matérielle du mur, l\'Agbogboza, le silence de la loi de 2026 et une comparaison avec le Morne Brabant (Maurice).'],
 ['article','Article en préparation','Du patrimoine colonial au tourisme d\'État','Une histoire des politiques patrimoniales et touristiques au Togo (1884-2026).'],
-['comm','Communication','REAF 2026, Campus Condorcet','Atelier « Nouvelles écritures en études africaines » : la muraille et le fort face à face.'],
+['comm','Communication','REAF 2026, Campus Condorcet','Atelier « Nouvelles écritures en études africaines » : la muraille et le fort face à face. Ma première communication scientifique.','reaf-2026.html'],
 ['comm','Proposition','Colloque « Patrimoines et politiques »','Sorbonne Nouvelle, Palais de la Porte dorée, 11-12 mars 2027 : qui fait le patrimoine au Togo ?']];
 const labels={all:'Tout',article:'Articles',comm:'Communications'};
 const fl=document.getElementById('filters'),li=document.getElementById('list');
 let cur='all';
 const draw=()=>{
 fl.innerHTML=Object.entries(labels).map(([k,v])=>`<button type="button" data-k="${k}" aria-pressed="${k===cur}">${v}</button>`).join('');
-li.innerHTML=works.filter(w=>cur==='all'||w[0]===cur).map(w=>`<div class="item fb"><span class="ty">${w[1]}</span><div><h3>${w[2]}</h3><p>${w[3]}</p></div></div>`).join('');
+li.innerHTML=works.filter(w=>cur==='all'||w[0]===cur).map(w=>`<div class="item fb"><span class="ty">${w[1]}</span><div><h3>${w[2]}</h3><p>${w[3]}</p>${w[4]?`<a class="exl" href="${w[4]}">Voir la page →</a>`:''}</div></div>`).join('');
 };
 fl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.k;draw();});
 draw();
