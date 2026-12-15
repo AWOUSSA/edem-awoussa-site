@@ -143,6 +143,22 @@
         }
       ],
       "videos": []
+    },
+    {
+      "rubrique": "autre",
+      "titre": "Atelier de terrain au château de Vendôme",
+      "lieu": "Vendôme",
+      "date": "2024",
+      "texte": "",
+      "couverture": "/medias/vendome-2024-equipe.jpg",
+      "page": "vendome-2024.html",
+      "photos": [
+        {
+          "image": "/medias/vendome-2024-equipe.jpg",
+          "legende": "Avec l'association Château de Vendôme"
+        }
+      ],
+      "videos": []
     }
   ]
 }
