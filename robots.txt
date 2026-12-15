@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /admin/
 
-Sitemap: https://edem-awoussa.netlify.app/sitemap.xml
+Sitemap: https://awoussa.github.io/edem-awoussa-site/sitemap.xml
