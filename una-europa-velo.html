@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Le patrimoine de Paris 1 à vélo, projet Una Europa · Edem Augustin Awoussa</title>
+<meta name="description" content="Projet Una Europa du Master 2 de l'IREST : valoriser le patrimoine de l'Université Paris 1 Panthéon-Sorbonne grâce à la mobilité douce, avec un circuit à vélo.">
+<style>
+:root{--navy:#0f2a5c;--cream:#f6efe4;--paper:#fffaf2;--ink:#22160f;--soft:#5b4a3e;--lat:#a63d22;--gold:#f2b632;--line:#e2d5c2}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Times New Roman",Times,serif;font-size:18px;line-height:1.6;color:var(--ink);background:#fff}
+a{color:var(--lat)}
+.w{max-width:1160px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+nav{background:var(--navy);position:sticky;top:0;z-index:10}
+nav .w{display:flex;align-items:center;gap:16px;min-height:56px;flex-wrap:wrap}
+nav b a{color:#fff;text-decoration:none;font-size:17px;font-weight:600}
+nav .l{margin-left:auto;display:flex;flex-wrap:wrap;gap:2px}
+nav .l a{color:#fff;text-decoration:none;padding:6px 10px;border-radius:4px;font-size:16px}
+nav .l a:hover{background:#ffffff26;box-shadow:inset 0 -2px 0 var(--gold)}
+header{background:var(--navy);color:#fff;padding:56px 0 64px}
+header .w{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+.k{color:var(--gold);font-size:15px;letter-spacing:.06em;text-transform:uppercase;margin:0 0 10px}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.1;margin:0 0 18px;font-weight:600}
+header p{color:#dfe6f5;margin:0 0 14px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:22px;padding-top:18px;border-top:1px solid #ffffff33;font-size:16px}
+.facts b{color:var(--gold);font-weight:600}
+.cover{background:var(--paper);padding:12px 12px 14px;border-radius:3px;box-shadow:0 14px 30px #0006;transform:rotate(1.2deg)}
+.cover img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.cover small{display:block;color:var(--soft);font-size:15px;margin-top:8px;font-style:italic}
+section{padding:64px 0}
+section.c{background:var(--cream)}
+h2{font-size:clamp(28px,3.6vw,38px);margin:0 0 8px;font-weight:600}
+h2:after{content:"";display:block;width:56px;height:3px;background:var(--lat);margin-top:12px}
+.lead{max-width:760px;color:var(--soft);margin:14px 0 0}
+.miss{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:30px}
+.miss div{background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--lat);border-radius:4px;padding:20px 20px 18px}
+.miss h3{margin:0 0 8px;font-size:21px;font-weight:600}
+.miss p{margin:0;color:var(--soft);font-size:17px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:34px;margin-top:30px}
+.lieu{background:#fff;border:1px solid var(--line);border-radius:4px;overflow:hidden}
+.lieu img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}
+.lieu div{padding:20px 22px 22px}
+.lieu h3{margin:0 0 4px;font-size:24px;font-weight:600}
+.lieu .it{margin:0 0 10px;color:var(--lat);font-style:italic}
+.lieu p{margin:0 0 10px;font-size:17px}
+.lieu ul{margin:6px 0 0;padding-left:18px;font-size:17px;color:var(--soft)}
+.note{margin-top:22px;background:var(--paper);border:1px dashed var(--line);border-radius:4px;padding:16px 20px;font-size:17px}
+.aff{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:28px 24px;margin-top:34px}
+.aff figure{margin:0;background:var(--paper);padding:10px 10px 14px;border-radius:2px;box-shadow:0 6px 16px #22160f22;transition:transform .2s}
+.aff figure:nth-child(3n+1){transform:rotate(-1deg)}
+.aff figure:nth-child(3n+2){transform:rotate(.8deg)}
+.aff figure:hover{transform:none;box-shadow:0 10px 24px #22160f33}
+.aff a{display:block}
+.aff img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+.aff figcaption{margin-top:10px;font-size:16px;line-height:1.35}
+.aff figcaption b{display:block;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--lat);font-weight:600;margin-bottom:2px}
+.team{display:grid;grid-template-columns:1.3fr 1fr;gap:28px;align-items:center;margin-top:30px;background:var(--paper);border:1px solid var(--line);border-radius:4px;padding:16px}
+.team figure{margin:0}.team img{display:block;width:100%;border-radius:2px}
+.team h3{margin:0 0 8px;font-size:23px;font-weight:600}.team p{margin:0 0 10px;font-size:17px}
+@media (max-width:860px){.team{grid-template-columns:1fr}}
+.aff figcaption small{display:block;font-size:12.5px;color:var(--soft);margin-top:4px}
+.fin{background:var(--navy);color:#fff;text-align:center;padding:70px 0}
+.fin blockquote{max-width:780px;margin:0 auto;font-size:clamp(21px,2.6vw,27px);line-height:1.5;font-style:italic}
+.fin blockquote b{display:block;margin-top:14px;font-style:normal;color:var(--gold)}
+.fin .sig{margin:18px 0 0;color:#c9d3ea}
+.src{font-size:14.5px;color:var(--soft);margin-top:30px}
+footer{background:#0a1d40;color:#c9d3ea;padding:26px 0;font-size:15px}
+footer a{color:#fff}
+@media (max-width:860px){header .w,.two{grid-template-columns:1fr}.cover{transform:none}nav .l{margin-left:0}}
+.src{font-size:16px;color:var(--soft);margin-top:26px}.src a{color:var(--lat)}
+.lieu small{display:block;font-size:13px;color:var(--soft);padding:6px 20px 0}
+</style>
+</head>
+<body>
+<nav><div class="w"><b><a href="index.html">E. A. Awoussa</a></b><div class="l"><a href="index.html#parcours">Mon parcours</a><a href="#projet">Le projet</a><a href="#lieux">Les lieux</a><a href="index.html#contact">Contact</a></div></div></nav>
+
+<header><div class="w">
+<div>
+<p class="k">Projet européen Una Europa · Master 2</p>
+<h1>Le patrimoine de Paris 1, à vélo</h1>
+<p>Pendant mon Master 2 à l'IREST, j'ai participé à un projet de l'alliance universitaire européenne Una Europa. Notre sujet : faire découvrir le patrimoine de l'Université Paris 1 Panthéon-Sorbonne grâce à la mobilité douce.</p>
+<p>L'idée était simple : relier à vélo les lieux de l'université, et montrer qu'on peut visiter le patrimoine autrement, lentement, sans voiture.</p>
+<div class="facts"><span><b>Lieu</b> · Paris</span><span><b>Cadre</b> · Master 2 IREST, Paris 1</span><span><b>Réseau</b> · Una Europa</span></div>
+</div>
+<figure class="cover" style="margin:0"><img src="/medias/una-europa-velo.jpg" alt="Edem Augustin Awoussa, casque de vélo sur la tête, avec des participants du projet pendant une pause"><small>Casque sur la tête, une pause pendant une sortie à vélo du projet.</small></figure>
+</div></header>
+
+<section id="projet"><div class="w">
+<h2>Le projet</h2>
+<p class="lead">Un projet de valorisation du patrimoine, mené en équipe dans un cadre européen.</p>
+<div class="miss">
+<div><h3>Una Europa</h3><p>Paris 1 fait partie d'Una Europa, une alliance d'universités européennes qui fait travailler ensemble étudiants et enseignants de plusieurs pays.</p></div>
+<div><h3>La mobilité douce</h3><p>Le vélo comme façon de découvrir la ville : à son rythme, d'un lieu à l'autre, en regardant les bâtiments et les quartiers qu'on traverse.</p></div>
+<div><h3>Un circuit patrimonial</h3><p>Construire un circuit à vélo qui relie les sites de l'université et raconte leur histoire aux étudiants, aux visiteurs et aux habitants.</p></div>
+</div>
+</div></section>
+
+<section class="c" id="lieux"><div class="w">
+<h2>Le patrimoine de Paris 1</h2>
+<p class="lead">L'université est installée dans des bâtiments qui racontent plusieurs siècles d'histoire de Paris.</p>
+<div class="miss">
+<div><h3>La Sorbonne</h3><p>Reconstruite à la fin du XIX<sup>e</sup> siècle par l'architecte Henri-Paul Nénot, autour de la chapelle du XVII<sup>e</sup> siècle voulue par Richelieu.</p></div>
+<div><h3>Le Panthéon</h3><p>L'ancienne faculté de droit, place du Panthéon, dessinée par Soufflot au XVIII<sup>e</sup> siècle, face au monument.</p></div>
+<div><h3>L'Institut d'art et d'archéologie</h3><p>Le bâtiment de briques rouges de la rue Michelet, œuvre de Paul Bigot, achevé à la fin des années 1920.</p></div>
+<div><h3>Tolbiac</h3><p>Le centre Pierre-Mendès-France, dans le XIII<sup>e</sup> arrondissement, grande tour des années 1970.</p></div>
+</div>
+</div></section>
+
+<footer><div class="w">© 2026 Edem Augustin Awoussa · <a href="index.html">Retour au site</a> · <a href="vendome-2024.html">Atelier de Vendôme</a> · <a href="index.html#contact">Me contacter</a></div></footer>
+</body>
+</html>
