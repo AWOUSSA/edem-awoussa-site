@@ -2,6 +2,58 @@
   "albums": [
     {
       "rubrique": "stage",
+      "titre": "Stage à Canoë Company, face à Chenonceau",
+      "lieu": "Civray-de-Touraine",
+      "date": "2025",
+      "texte": "",
+      "couverture": "/medias/canoe-03-sourire.jpg",
+      "page": "stage-canoe.html",
+      "photos": [
+        {
+          "image": "/medias/canoe-03-sourire.jpg",
+          "legende": "En canoë devant le château de Chenonceau"
+        },
+        {
+          "image": "/medias/canoe-08-clients.jpg",
+          "legende": "Retour au ponton avec un groupe, en fin de journée"
+        },
+        {
+          "image": "/medias/canoe-01-arches.jpg",
+          "legende": "Au pied du château, sous la grande galerie"
+        },
+        {
+          "image": "/medias/canoe-04-galerie.jpg",
+          "legende": "La galerie posée sur le Cher"
+        },
+        {
+          "image": "/medias/canoe-05-chateau.jpg",
+          "legende": "Au plus près du château"
+        },
+        {
+          "image": "/medias/canoe-06-mur.jpg",
+          "legende": "Le long des vieux murs, au fil de l'eau"
+        },
+        {
+          "image": "/medias/canoe-02-cher.jpg",
+          "legende": "La rivière et le château au loin"
+        },
+        {
+          "image": "/medias/canoe-07-fete.jpg",
+          "legende": "Fête sur le Cher à Chissay-en-Touraine"
+        },
+        {
+          "image": "/medias/canoe-09-rivercamp.jpg",
+          "legende": "Le camping où j'assurais l'accueil"
+        },
+        {
+          "image": "/medias/canoe-10-brochures.jpg",
+          "legende": "Les brochures que je présentais aux visiteurs"
+        }
+      ],
+      "videos": []
+    },
+    {
+      "rubrique": "stage",
       "titre": "Stage au Musée diocésain d'Agrigente",
       "lieu": "Agrigente, Sicile",
       "date": "2024",
