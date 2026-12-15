@@ -63,7 +63,7 @@ const css=`
 const st=document.createElement('style');st.textContent=css;document.head.appendChild(st);
 
 let albums=[];let lb,cur,idx=0;
-function sub(a){return [a.lieu,a.date].filter(Boolean).map(esc).join(' · ')}
+function sub(a){return [a.lieu,a.date].filter(Boolean).map(esc).join(', ')}
 function card(a,i){
  const r=RUB[a.rubrique]||RUB.autre,c=cover(a),np=photos(a).length,nv=videos(a).length;
  if(a.page)return `<a class="galb" href="${esc(a.page)}" style="--c:${r[1]};text-decoration:none"><div class="im" style="${c?`background-image:url('${esc(c)}')`:''}"><span class="tg">${esc(r[0])}</span><span class="ct"><span>Voir la page du stage</span></span></div><div class="tx"><h3>${esc(a.titre)}</h3><p>${sub(a)}</p></div></a>`;
@@ -92,7 +92,7 @@ function openAlb(i){
   lb.addEventListener('click',e=>{if(e.target===lb||e.target.closest('.x'))close();const t=e.target.closest('[data-p]');if(t)show(+t.dataset.p);if(e.target.closest('.pv'))show(idx-1);if(e.target.closest('.nx'))show(idx+1);});
   document.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(idx-1);if(e.key==='ArrowRight')show(idx+1);});}
  const P=photos(cur),V=videos(cur),r=RUB[cur.rubrique]||RUB.autre;
- let h=`<div class="in"><div class="hd"><div><div class="sub">${esc(r[0])}${sub(cur)?' · '+sub(cur):''}</div><h2>${esc(cur.titre)}</h2></div><button class="x" type="button" aria-label="Fermer">×</button></div>`;
+ let h=`<div class="in"><div class="hd"><div><div class="sub">${esc(r[0])}${sub(cur)?', '+sub(cur):''}</div><h2>${esc(cur.titre)}</h2></div><button class="x" type="button" aria-label="Fermer">×</button></div>`;
  if(P.length){h+=`<div class="stage">${P.length>1?'<button class="nv pv" type="button" aria-label="Photo précédente">‹</button>':''}<img alt=""><span></span>${P.length>1?'<button class="nv nx" type="button" aria-label="Photo suivante">›</button>':''}</div><p class="cap"></p>`;
   if(P.length>1)h+=`<div class="th">${P.map((p,j)=>`<button type="button" data-p="${j}" style="background-image:url('${esc(p.image)}')" aria-label="Photo ${j+1}"></button>`).join('')}</div>`;}
  if(cur.texte)h+=`<p class="txt">${esc(cur.texte)}</p>`;
