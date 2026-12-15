@@ -6,7 +6,7 @@
       "lieu": "Agrigente, Sicile",
       "date": "2024",
       "texte": "Stage Erasmus+ de médiation et de valorisation du patrimoine au MUDIA : accueil des visiteurs, visites de la cathédrale San Gerlando et de ses trésors, bibliothèques anciennes.",
-      "couverture": "/medias/stage-it-02-mudia.jpg",
+      "couverture": "/medias/stage-it-13-equipe.jpg",
       "photos": [
         {
           "image": "/medias/stage-it-01-gattopardo.jpg",
@@ -14,7 +14,7 @@
         },
         {
           "image": "/medias/stage-it-02-mudia.jpg",
-          "legende": "Au Musée diocésain d'Agrigente (MUDIA)"
+          "legende": "En tenue du MUDIA, dans la cathédrale"
         },
         {
           "image": "/medias/stage-it-03-bibliotheque.jpg",
@@ -55,6 +55,18 @@
         {
           "image": "/medias/stage-it-12-nef.jpg",
           "legende": "Les arcs et le plafond de la nef de la cathédrale"
+        },
+        {
+          "image": "/medias/stage-it-13-equipe.jpg",
+          "legende": "Toute l'équipe réunie"
+        },
+        {
+          "image": "/medias/stage-it-14-soiree.jpg",
+          "legende": "Soirée avec les collègues"
+        },
+        {
+          "image": "/medias/stage-it-15-musee.jpg",
+          "legende": "Dans les salles du MUDIA"
         }
       ],
       "videos": [],
