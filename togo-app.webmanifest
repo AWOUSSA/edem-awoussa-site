@@ -1,0 +1,17 @@
+{
+ "name": "Découvrir le Togo",
+ "short_name": "Togo",
+ "description": "Guide des lieux, monuments, fêtes et danses du Togo, par Edem Augustin Awoussa.",
+ "lang": "fr",
+ "id": "decouvrir.html",
+ "start_url": "decouvrir.html?app=1",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#f6efe4",
+ "theme_color": "#0f2a5c",
+ "icons": [
+  {"src": "app-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+  {"src": "app-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+  {"src": "app-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+ ]
+}

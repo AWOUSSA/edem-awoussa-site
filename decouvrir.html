@@ -105,6 +105,22 @@ nav .dd .ddp a{display:block!important;width:100%;white-space:nowrap;flex-shrink
 nav .scroll>a{flex-shrink:0}
 @media (max-width:700px){nav .scroll:has(.dd[open]){-webkit-mask-image:none!important;mask-image:none!important}nav .dd .ddp{position:fixed;top:56px;left:10px;right:10px;min-width:0}nav .dd summary{font-size:16px}}
 </style>
+<link rel="manifest" href="togo-app.webmanifest">
+<meta name="theme-color" content="#0f2a5c">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Togo">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<style id="app-css">
+.appbox{margin-top:26px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;max-width:640px;padding:14px 16px;background:#fbf6ea;color:#1d2433;border-radius:4px;box-shadow:2px 3px 0 #00000033;transform:rotate(-.6deg)}
+.appbox img{width:46px;height:46px;border-radius:10px;flex:none}
+.appbox div{flex:1;min-width:200px;font-size:16px;line-height:1.4}
+.appbox b{display:block;font-size:18px}
+.appbox button{font:inherit;font-weight:700;font-size:16px;padding:9px 16px;border:2px solid #1d2433;border-radius:6px;background:#ffce00;color:#1d2433;cursor:pointer}
+.appbox .how{display:none;font-size:15px;color:#4a3f35}
+.appbox[hidden]{display:none}
+</style>
 </head>
 <body>
 <style>
@@ -196,6 +212,7 @@ footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 <p>Lagunes et plages du golfe de Guinée, cascades des forêts de Kpalimé, maisons-tours du Koutammakou, grandes fêtes traditionnelles : un pays étroit, mais d'une étonnante diversité, à parcourir du sud au nord.</p>
 <div class="kpi"><div><b>25</b><span>lieux à découvrir</span></div><div><b>5</b><span>régions</span></div><div><b>600 km</b><span>du littoral aux savanes</span></div><div><b>2</b><span>inscriptions UNESCO</span></div></div>
 <div class="jump"><a href="#incontournables">Les incontournables</a><a class="o" href="#lieux">Tous les lieux</a><a class="o" href="#fetes">Fêtes</a><a class="o" href="#danses">Danses</a></div>
+<div class="appbox" id="appbox" hidden><img src="app-icon-192.png" alt=""><div><b>Emportez le guide sur votre téléphone</b><span>Installez « Découvrir le Togo » comme une application. Il reste lisible même sans connexion.</span><span class="how" id="apphow"></span></div><button type="button" id="appbtn">Installer l'appli</button></div>
 </div>
 </header>
 
@@ -261,5 +278,23 @@ document.querySelectorAll('.tc').forEach(a=>a.addEventListener('click',()=>{r='T
 </script>
 <script src="galerie.js" defer></script>
 <script>document.addEventListener('click',e=>{document.querySelectorAll('nav details.dd[open]').forEach(d=>{if(!d.contains(e.target)||e.target.closest('.ddp a'))d.removeAttribute('open')})});</script>
+<script>
+(function(){
+const box=document.getElementById('appbox'),btn=document.getElementById('appbtn'),how=document.getElementById('apphow');
+if('serviceWorker' in navigator&&location.protocol==='https:'){navigator.serviceWorker.register('sw.js',{scope:'./'}).catch(()=>{});}
+const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+if(standalone)return;
+const ios=/iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+let ev=null;
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();ev=e;box.hidden=false;});
+window.addEventListener('appinstalled',()=>{box.hidden=true;});
+btn.addEventListener('click',async()=>{
+  if(ev){ev.prompt();await ev.userChoice;ev=null;box.hidden=true;return;}
+  how.style.display='block';
+  how.textContent=ios?"Sur iPhone : touchez le bouton Partager de Safari, puis « Sur l'écran d'accueil ».":"Ouvrez le menu de votre navigateur, puis choisissez « Installer l'application » ou « Ajouter à l'écran d'accueil ».";
+});
+box.hidden=false;
+})();
+</script>
 </body>
 </html>
