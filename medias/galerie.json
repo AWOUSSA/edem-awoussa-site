@@ -251,6 +251,30 @@
         }
       ],
       "videos": []
+    },
+    {
+      "rubrique": "comm",
+      "titre": "Ma première communication, REAF 2026",
+      "lieu": "Campus Condorcet, Aubervilliers",
+      "date": "2026",
+      "texte": "",
+      "couverture": "/medias/reaf-03-badge.jpg",
+      "page": "reaf-2026.html",
+      "photos": [
+        {
+          "image": "/medias/reaf-01-affiche.jpg",
+          "legende": "9es Rencontres des études africaines en France"
+        },
+        {
+          "image": "/medias/reaf-02-ascenseur.jpg",
+          "legende": "En route vers mon atelier"
+        },
+        {
+          "image": "/medias/reaf-03-badge.jpg",
+          "legende": "Edem Augustin Awoussa, intervenant"
+        }
+      ],
+      "videos": []
     }
   ]
 }
