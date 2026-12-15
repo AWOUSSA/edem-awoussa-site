@@ -623,6 +623,7 @@ const n=document.getElementById('n').value.trim(),em=document.getElementById('e'
 out.classList.add('on');
 if(!n||!em||!m){out.textContent='Merci de remplir les trois champs.';return;}
 if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){out.textContent='Merci de vérifier votre adresse e-mail.';return;}
+if(!/netlify\.app$/.test(location.hostname)){location.href='mailto:edem.awoussa@univ-poitiers.fr?subject='+encodeURIComponent('Message de '+n+' depuis le site')+'&body='+encodeURIComponent(m+'\n\n'+n+' ('+em+')');out.textContent="Votre messagerie va s'ouvrir avec votre message. Il vous suffit de l'envoyer.";return;}
 const b=f.querySelector('button[type=submit]');b.disabled=true;b.textContent='Envoi en cours…';
 try{
 const r=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()});
