@@ -275,6 +275,82 @@
         }
       ],
       "videos": []
+    },
+    {
+      "rubrique": "autre",
+      "titre": "La Petite France en podcast, Strasbourg",
+      "lieu": "Strasbourg",
+      "date": "2024",
+      "texte": "",
+      "couverture": "medias/pf-01-pont.jpg",
+      "page": "petite-france.html",
+      "photos": [
+        {
+          "image": "medias/pf-01-pont.jpg",
+          "legende": "Au-dessus de l'Ill, face aux façades de la Petite France"
+        },
+        {
+          "image": "medias/pf-02-camarades.jpg",
+          "legende": "Avec des camarades du master, au bord de l'Ill"
+        },
+        {
+          "image": "medias/pf-03-zix.jpg",
+          "legende": "Au cœur de la Petite France"
+        },
+        {
+          "image": "medias/pf-04-bain.jpg",
+          "legende": "Les grandes maisons à colombages"
+        },
+        {
+          "image": "medias/pf-05-colombages.jpg",
+          "legende": "Une façade de la rue du Bain-aux-Plantes"
+        },
+        {
+          "image": "medias/pf-06-facades.jpg",
+          "legende": "Le long de l'Ill, près d'une passerelle à cadenas"
+        },
+        {
+          "image": "medias/pf-07-passerelle.jpg",
+          "legende": "Au-dessus des écluses de la Petite France"
+        },
+        {
+          "image": "medias/pf-08-terrain.jpg",
+          "legende": "Devant les maisons à colombages"
+        },
+        {
+          "image": "medias/pf-09-reflets.jpg",
+          "legende": "Les eaux calmes de l'Ill"
+        },
+        {
+          "image": "medias/pf-10-quais.jpg",
+          "legende": "L'Ill et ses péniches"
+        },
+        {
+          "image": "medias/pf-11-toits.jpg",
+          "legende": "Vue depuis la cathédrale"
+        },
+        {
+          "image": "medias/pf-12-poteries.jpg",
+          "legende": "Poteries de Soufflenheim, savoir-faire d'Alsace"
+        },
+        {
+          "image": "medias/pf-13-terroir.jpg",
+          "legende": "Une ardoise pleine d'humour"
+        },
+        {
+          "image": "medias/pf-14-selfie.jpg",
+          "legende": "Sur l'Ill, avant de repartir"
+        },
+        {
+          "image": "medias/pf-15-europe.jpg",
+          "legende": "Devant le siège du Conseil de l'Europe"
+        },
+        {
+          "image": "medias/pf-16-visite.jpg",
+          "legende": "Badge de visiteur, 22 mars 2024"
+        }
+      ],
+      "videos": []
     }
   ]
 }
