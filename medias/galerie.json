@@ -159,6 +159,22 @@
         }
       ],
       "videos": []
+    },
+    {
+      "rubrique": "autre",
+      "titre": "Le patrimoine de Paris 1 à vélo (Una Europa)",
+      "lieu": "Paris",
+      "date": "2024-2025",
+      "texte": "",
+      "couverture": "/medias/una-europa-velo.jpg",
+      "page": "una-europa-velo.html",
+      "photos": [
+        {
+          "image": "/medias/una-europa-velo.jpg",
+          "legende": "Pause pendant une sortie à vélo du projet"
+        }
+      ],
+      "videos": []
     }
   ]
 }
