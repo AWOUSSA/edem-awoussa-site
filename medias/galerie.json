@@ -182,12 +182,48 @@
       "lieu": "Cannes",
       "date": "2024",
       "texte": "",
-      "couverture": "/medias/hackathon-cannes-2024.jpg",
+      "couverture": "/medias/hk-08-prix.jpg",
       "page": "hackathon-cannes-2024.html",
       "photos": [
         {
           "image": "/medias/hackathon-cannes-2024.jpg",
           "legende": "Les participants du hackathon au Palais des Festivals"
+        },
+        {
+          "image": "/medias/hk-01-plateau.jpg",
+          "legende": "Sur le plateau du hackathon, janvier 2024"
+        },
+        {
+          "image": "/medias/hk-02-decor.jpg",
+          "legende": "Devant le décor du hackathon, 29-31 janvier"
+        },
+        {
+          "image": "/medias/hk-03-desk.jpg",
+          "legende": "Au studio du Palais des Festivals"
+        },
+        {
+          "image": "/medias/hk-04-studio.jpg",
+          "legende": "Le plateau, avant les pitchs"
+        },
+        {
+          "image": "/medias/hk-05-equipe.jpg",
+          "legende": "Une pause avec l'équipe Truck Tracker"
+        },
+        {
+          "image": "/medias/hk-06-dda.jpg",
+          "legende": "L'équipe au DDA, îles de Lérins, 5 septembre 2024"
+        },
+        {
+          "image": "/medias/hk-07-remparts.jpg",
+          "legende": "Avec mes deux camarades de l'IREST, face à Cannes"
+        },
+        {
+          "image": "/medias/hk-08-prix.jpg",
+          "legende": "Les lauréats et les organisateurs, au DDA"
+        },
+        {
+          "image": "/medias/hk-09-scene.jpg",
+          "legende": "Sur scène, au bord de la mer"
         }
       ],
       "videos": []
