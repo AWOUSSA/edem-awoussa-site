@@ -1,356 +1,380 @@
 {
-  "albums": [
+ "albums": [
+  {
+   "rubrique": "stage",
+   "titre": "Stage à Canoë Company, face à Chenonceau",
+   "lieu": "Civray-de-Touraine",
+   "date": "2025",
+   "texte": "",
+   "couverture": "medias/canoe-03-sourire.jpg",
+   "page": "stage-canoe.html",
+   "photos": [
     {
-      "rubrique": "stage",
-      "titre": "Stage à Canoë Company, face à Chenonceau",
-      "lieu": "Civray-de-Touraine",
-      "date": "2025",
-      "texte": "",
-      "couverture": "medias/canoe-03-sourire.jpg",
-      "page": "stage-canoe.html",
-      "photos": [
-        {
-          "image": "medias/canoe-03-sourire.jpg",
-          "legende": "En canoë devant le château de Chenonceau"
-        },
-        {
-          "image": "medias/canoe-08-clients.jpg",
-          "legende": "Retour au ponton avec un groupe, en fin de journée"
-        },
-        {
-          "image": "medias/canoe-01-arches.jpg",
-          "legende": "Au pied du château, sous la grande galerie"
-        },
-        {
-          "image": "medias/canoe-04-galerie.jpg",
-          "legende": "La galerie posée sur le Cher"
-        },
-        {
-          "image": "medias/canoe-05-chateau.jpg",
-          "legende": "Au plus près du château"
-        },
-        {
-          "image": "medias/canoe-06-mur.jpg",
-          "legende": "Le long des vieux murs, au fil de l'eau"
-        },
-        {
-          "image": "medias/canoe-02-cher.jpg",
-          "legende": "La rivière et le château au loin"
-        },
-        {
-          "image": "medias/canoe-07-fete.jpg",
-          "legende": "Fête sur le Cher à Chissay-en-Touraine"
-        },
-        {
-          "image": "medias/canoe-09-rivercamp.jpg",
-          "legende": "Le camping où j'assurais l'accueil"
-        },
-        {
-          "image": "medias/canoe-10-brochures.jpg",
-          "legende": "Les brochures que je présentais aux visiteurs"
-        }
-      ],
-      "videos": []
+     "image": "medias/canoe-03-sourire.jpg",
+     "legende": "En canoë devant le château de Chenonceau"
     },
     {
-      "rubrique": "stage",
-      "titre": "Stage au Musée diocésain d'Agrigente",
-      "lieu": "Agrigente, Sicile",
-      "date": "2024",
-      "texte": "Stage Erasmus+ de médiation et de valorisation du patrimoine au MUDIA : accueil des visiteurs, visites de la cathédrale San Gerlando et de ses trésors, bibliothèques anciennes.",
-      "couverture": "medias/stage-it-13-equipe.jpg",
-      "photos": [
-        {
-          "image": "medias/stage-it-01-gattopardo.jpg",
-          "legende": "Avec l'équipe du MUDIA, dans le magazine Gattopardo"
-        },
-        {
-          "image": "medias/stage-it-02-mudia.jpg",
-          "legende": "En tenue du MUDIA, dans la cathédrale"
-        },
-        {
-          "image": "medias/stage-it-03-bibliotheque.jpg",
-          "legende": "Dans la bibliothèque Lucchesiana d'Agrigente"
-        },
-        {
-          "image": "medias/stage-it-04-manuscrits.jpg",
-          "legende": "Livres anciens et manuscrits"
-        },
-        {
-          "image": "medias/stage-it-05-blason.jpg",
-          "legende": "Panneau de médiation : le blason du royaume de Sicile, plafond du XVIIe siècle"
-        },
-        {
-          "image": "medias/stage-it-06-plafond.jpg",
-          "legende": "Sous le plafond peint de la cathédrale San Gerlando"
-        },
-        {
-          "image": "medias/stage-it-07-sala-tomasi.jpg",
-          "legende": "Fiche de visite en français de la salle Tomasi"
-        },
-        {
-          "image": "medias/stage-it-08-cle-tour.jpg",
-          "legende": "La clé de la tour de la cathédrale"
-        },
-        {
-          "image": "medias/stage-it-09-capitale.jpg",
-          "legende": "Agrigente, capitale italienne de la culture 2025"
-        },
-        {
-          "image": "medias/stage-it-10-vue.jpg",
-          "legende": "Vue sur la vallée et la mer depuis la vieille ville"
-        },
-        {
-          "image": "medias/stage-it-11-scala.jpg",
-          "legende": "À la Scala dei Turchi, sur la côte d'Agrigente"
-        },
-        {
-          "image": "medias/stage-it-12-nef.jpg",
-          "legende": "Les arcs et le plafond de la nef de la cathédrale"
-        },
-        {
-          "image": "medias/stage-it-13-equipe.jpg",
-          "legende": "Toute l'équipe réunie"
-        },
-        {
-          "image": "medias/stage-it-14-soiree.jpg",
-          "legende": "Soirée avec les collègues"
-        },
-        {
-          "image": "medias/stage-it-15-musee.jpg",
-          "legende": "Dans l'église Santa Maria dei Greci"
-        },
-        {
-          "image": "medias/stage-it-16-musee.jpg",
-          "legende": "Dans le MUDIA"
-        }
-      ],
-      "videos": [],
-      "page": "stage-agrigente.html"
+     "image": "medias/canoe-08-clients.jpg",
+     "legende": "Retour au ponton avec un groupe, en fin de journée"
     },
     {
-      "rubrique": "autre",
-      "titre": "Salon IFTM Top Resa 2024 avec INNTO France",
-      "lieu": "Paris",
-      "date": "2024",
-      "texte": "",
-      "couverture": "medias/iftm-2024-innto.jpg",
-      "page": "iftm-2024.html",
-      "photos": [
-        {
-          "image": "medias/iftm-2024-innto.jpg",
-          "legende": "Avec les étudiants bénévoles sur le stand INNTO France"
-        }
-      ],
-      "videos": []
+     "image": "medias/canoe-01-arches.jpg",
+     "legende": "Au pied du château, sous la grande galerie"
     },
     {
-      "rubrique": "autre",
-      "titre": "Atelier de terrain au château de Vendôme",
-      "lieu": "Vendôme",
-      "date": "2024",
-      "texte": "",
-      "couverture": "medias/vendome-2024-equipe.jpg",
-      "page": "vendome-2024.html",
-      "photos": [
-        {
-          "image": "medias/vendome-2024-equipe.jpg",
-          "legende": "Avec l'association Château de Vendôme"
-        }
-      ],
-      "videos": []
+     "image": "medias/canoe-04-galerie.jpg",
+     "legende": "La galerie posée sur le Cher"
     },
     {
-      "rubrique": "autre",
-      "titre": "Le patrimoine de Paris 1 à vélo (Una Europa)",
-      "lieu": "Paris",
-      "date": "2024-2025",
-      "texte": "",
-      "couverture": "medias/una-europa-velo.jpg",
-      "page": "una-europa-velo.html",
-      "photos": [
-        {
-          "image": "medias/una-europa-velo.jpg",
-          "legende": "Pause pendant une sortie à vélo du projet"
-        }
-      ],
-      "videos": []
+     "image": "medias/canoe-05-chateau.jpg",
+     "legende": "Au plus près du château"
     },
     {
-      "rubrique": "autre",
-      "titre": "Hackathon Tech for Tourism, Cannes is Up",
-      "lieu": "Cannes",
-      "date": "2024",
-      "texte": "",
-      "couverture": "medias/hk-08-prix.jpg",
-      "page": "hackathon-cannes-2024.html",
-      "photos": [
-        {
-          "image": "medias/hackathon-cannes-2024.jpg",
-          "legende": "Les participants du hackathon au Palais des Festivals"
-        },
-        {
-          "image": "medias/hk-01-plateau.jpg",
-          "legende": "Sur le plateau du hackathon, janvier 2024"
-        },
-        {
-          "image": "medias/hk-02-decor.jpg",
-          "legende": "Devant le décor du hackathon, 29-31 janvier"
-        },
-        {
-          "image": "medias/hk-03-desk.jpg",
-          "legende": "Au studio du Palais des Festivals"
-        },
-        {
-          "image": "medias/hk-04-studio.jpg",
-          "legende": "Le plateau, avant les pitchs"
-        },
-        {
-          "image": "medias/hk-05-equipe.jpg",
-          "legende": "Une pause avec l'équipe Truck Tracker"
-        },
-        {
-          "image": "medias/hk-06-dda.jpg",
-          "legende": "L'équipe au DDA, îles de Lérins, 5 septembre 2024"
-        },
-        {
-          "image": "medias/hk-07-remparts.jpg",
-          "legende": "Avec mes deux camarades de l'IREST, face à Cannes"
-        },
-        {
-          "image": "medias/hk-08-prix.jpg",
-          "legende": "Les lauréats et les organisateurs, au DDA"
-        },
-        {
-          "image": "medias/hk-09-scene.jpg",
-          "legende": "Sur scène, au bord de la mer"
-        }
-      ],
-      "videos": []
+     "image": "medias/canoe-06-mur.jpg",
+     "legende": "Le long des vieux murs, au fil de l'eau"
     },
     {
-      "rubrique": "autre",
-      "titre": "Remise des diplômes du Master 2, IREST",
-      "lieu": "Paris",
-      "date": "2025",
-      "texte": "",
-      "couverture": "medias/m2-01-diplome.jpg",
-      "page": "master2-irest.html",
-      "photos": [
-        {
-          "image": "medias/m2-02-amphi.jpg",
-          "legende": "Avec deux camarades de promotion, diplômes en main"
-        },
-        {
-          "image": "medias/m2-03-cour.jpg",
-          "legende": "Dans la cour, en toge et toque"
-        },
-        {
-          "image": "medias/m2-01-diplome.jpg",
-          "legende": "Le rouleau à la main"
-        }
-      ],
-      "videos": []
+     "image": "medias/canoe-02-cher.jpg",
+     "legende": "La rivière et le château au loin"
     },
     {
-      "rubrique": "comm",
-      "titre": "Ma première communication, REAF 2026",
-      "lieu": "Campus Condorcet, Aubervilliers",
-      "date": "2026",
-      "texte": "",
-      "couverture": "medias/reaf-03-badge.jpg",
-      "page": "reaf-2026.html",
-      "photos": [
-        {
-          "image": "medias/reaf-01-affiche.jpg",
-          "legende": "9es Rencontres des études africaines en France"
-        },
-        {
-          "image": "medias/reaf-02-ascenseur.jpg",
-          "legende": "En route vers mon atelier"
-        },
-        {
-          "image": "medias/reaf-03-badge.jpg",
-          "legende": "Edem Augustin Awoussa, intervenant"
-        }
-      ],
-      "videos": []
+     "image": "medias/canoe-07-fete.jpg",
+     "legende": "Fête sur le Cher à Chissay-en-Touraine"
     },
     {
-      "rubrique": "autre",
-      "titre": "La Petite France en podcast, Strasbourg",
-      "lieu": "Strasbourg",
-      "date": "2024",
-      "texte": "",
-      "couverture": "medias/pf-01-pont.jpg",
-      "page": "petite-france.html",
-      "photos": [
-        {
-          "image": "medias/pf-01-pont.jpg",
-          "legende": "Au-dessus de l'Ill, face aux façades de la Petite France"
-        },
-        {
-          "image": "medias/pf-02-camarades.jpg",
-          "legende": "Avec des camarades du master, au bord de l'Ill"
-        },
-        {
-          "image": "medias/pf-03-zix.jpg",
-          "legende": "Au cœur de la Petite France"
-        },
-        {
-          "image": "medias/pf-04-bain.jpg",
-          "legende": "Les grandes maisons à colombages"
-        },
-        {
-          "image": "medias/pf-05-colombages.jpg",
-          "legende": "Une façade de la rue du Bain-aux-Plantes"
-        },
-        {
-          "image": "medias/pf-06-facades.jpg",
-          "legende": "Le long de l'Ill, près d'une passerelle à cadenas"
-        },
-        {
-          "image": "medias/pf-07-passerelle.jpg",
-          "legende": "Au-dessus des écluses de la Petite France"
-        },
-        {
-          "image": "medias/pf-08-terrain.jpg",
-          "legende": "Devant les maisons à colombages"
-        },
-        {
-          "image": "medias/pf-09-reflets.jpg",
-          "legende": "Les eaux calmes de l'Ill"
-        },
-        {
-          "image": "medias/pf-10-quais.jpg",
-          "legende": "L'Ill et ses péniches"
-        },
-        {
-          "image": "medias/pf-11-toits.jpg",
-          "legende": "Vue depuis la cathédrale"
-        },
-        {
-          "image": "medias/pf-12-poteries.jpg",
-          "legende": "Poteries de Soufflenheim, savoir-faire d'Alsace"
-        },
-        {
-          "image": "medias/pf-13-terroir.jpg",
-          "legende": "Une ardoise pleine d'humour"
-        },
-        {
-          "image": "medias/pf-14-selfie.jpg",
-          "legende": "Sur l'Ill, avant de repartir"
-        },
-        {
-          "image": "medias/pf-15-europe.jpg",
-          "legende": "Devant le siège du Conseil de l'Europe"
-        },
-        {
-          "image": "medias/pf-16-visite.jpg",
-          "legende": "Badge de visiteur, 22 mars 2024"
-        }
-      ],
-      "videos": []
+     "image": "medias/canoe-09-rivercamp.jpg",
+     "legende": "Le camping où j'assurais l'accueil"
+    },
+    {
+     "image": "medias/canoe-10-brochures.jpg",
+     "legende": "Les brochures que je présentais aux visiteurs"
     }
-  ]
+   ],
+   "videos": []
+  },
+  {
+   "rubrique": "stage",
+   "titre": "Stage au Musée diocésain d'Agrigente",
+   "lieu": "Agrigente, Sicile",
+   "date": "2024",
+   "texte": "Stage Erasmus+ de médiation et de valorisation du patrimoine au MUDIA : accueil des visiteurs, visites de la cathédrale San Gerlando et de ses trésors, bibliothèques anciennes.",
+   "couverture": "medias/stage-it-13-equipe.jpg",
+   "photos": [
+    {
+     "image": "medias/stage-it-01-gattopardo.jpg",
+     "legende": "Avec l'équipe du MUDIA, dans le magazine Gattopardo"
+    },
+    {
+     "image": "medias/stage-it-02-mudia.jpg",
+     "legende": "En tenue du MUDIA, dans la cathédrale"
+    },
+    {
+     "image": "medias/stage-it-03-bibliotheque.jpg",
+     "legende": "Dans la bibliothèque Lucchesiana d'Agrigente"
+    },
+    {
+     "image": "medias/stage-it-04-manuscrits.jpg",
+     "legende": "Livres anciens et manuscrits"
+    },
+    {
+     "image": "medias/stage-it-05-blason.jpg",
+     "legende": "Panneau de médiation : le blason du royaume de Sicile, plafond du XVIIe siècle"
+    },
+    {
+     "image": "medias/stage-it-06-plafond.jpg",
+     "legende": "Sous le plafond peint de la cathédrale San Gerlando"
+    },
+    {
+     "image": "medias/stage-it-07-sala-tomasi.jpg",
+     "legende": "Fiche de visite en français de la salle Tomasi"
+    },
+    {
+     "image": "medias/stage-it-08-cle-tour.jpg",
+     "legende": "La clé de la tour de la cathédrale"
+    },
+    {
+     "image": "medias/stage-it-09-capitale.jpg",
+     "legende": "Agrigente, capitale italienne de la culture 2025"
+    },
+    {
+     "image": "medias/stage-it-10-vue.jpg",
+     "legende": "Vue sur la vallée et la mer depuis la vieille ville"
+    },
+    {
+     "image": "medias/stage-it-11-scala.jpg",
+     "legende": "À la Scala dei Turchi, sur la côte d'Agrigente"
+    },
+    {
+     "image": "medias/stage-it-12-nef.jpg",
+     "legende": "Les arcs et le plafond de la nef de la cathédrale"
+    },
+    {
+     "image": "medias/stage-it-13-equipe.jpg",
+     "legende": "Toute l'équipe réunie"
+    },
+    {
+     "image": "medias/stage-it-14-soiree.jpg",
+     "legende": "Soirée avec les collègues"
+    },
+    {
+     "image": "medias/stage-it-15-musee.jpg",
+     "legende": "Dans l'église Santa Maria dei Greci"
+    },
+    {
+     "image": "medias/stage-it-16-musee.jpg",
+     "legende": "Dans le MUDIA"
+    }
+   ],
+   "videos": [],
+   "page": "stage-agrigente.html"
+  },
+  {
+   "rubrique": "autre",
+   "titre": "Salon IFTM Top Resa 2024 avec INNTO France",
+   "lieu": "Paris",
+   "date": "2024",
+   "texte": "",
+   "couverture": "medias/iftm-2024-innto.jpg",
+   "page": "iftm-2024.html",
+   "photos": [
+    {
+     "image": "medias/iftm-2024-innto.jpg",
+     "legende": "Avec les étudiants bénévoles sur le stand INNTO France"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "rubrique": "autre",
+   "titre": "Atelier de terrain au château de Vendôme",
+   "lieu": "Vendôme",
+   "date": "2024",
+   "texte": "",
+   "couverture": "medias/vendome-2024-equipe.jpg",
+   "page": "vendome-2024.html",
+   "photos": [
+    {
+     "image": "medias/vendome-2024-equipe.jpg",
+     "legende": "Avec l'association Château de Vendôme"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "rubrique": "autre",
+   "titre": "Le patrimoine de Paris 1 à vélo (Una Europa)",
+   "lieu": "Paris",
+   "date": "2024-2025",
+   "texte": "",
+   "couverture": "medias/una-europa-velo.jpg",
+   "page": "una-europa-velo.html",
+   "photos": [
+    {
+     "image": "medias/una-europa-velo.jpg",
+     "legende": "Pause pendant une sortie à vélo du projet"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "rubrique": "autre",
+   "titre": "Hackathon Tech for Tourism, Cannes is Up",
+   "lieu": "Cannes",
+   "date": "2024",
+   "texte": "",
+   "couverture": "medias/hk-08-prix.jpg",
+   "page": "hackathon-cannes-2024.html",
+   "photos": [
+    {
+     "image": "medias/hackathon-cannes-2024.jpg",
+     "legende": "Les participants du hackathon au Palais des Festivals"
+    },
+    {
+     "image": "medias/hk-01-plateau.jpg",
+     "legende": "Sur le plateau du hackathon, janvier 2024"
+    },
+    {
+     "image": "medias/hk-02-decor.jpg",
+     "legende": "Devant le décor du hackathon, 29-31 janvier"
+    },
+    {
+     "image": "medias/hk-03-desk.jpg",
+     "legende": "Au studio du Palais des Festivals"
+    },
+    {
+     "image": "medias/hk-04-studio.jpg",
+     "legende": "Le plateau, avant les pitchs"
+    },
+    {
+     "image": "medias/hk-05-equipe.jpg",
+     "legende": "Une pause avec l'équipe Truck Tracker"
+    },
+    {
+     "image": "medias/hk-06-dda.jpg",
+     "legende": "L'équipe au DDA, îles de Lérins, 5 septembre 2024"
+    },
+    {
+     "image": "medias/hk-07-remparts.jpg",
+     "legende": "Avec mes deux camarades de l'IREST, face à Cannes"
+    },
+    {
+     "image": "medias/hk-08-prix.jpg",
+     "legende": "Les lauréats et les organisateurs, au DDA"
+    },
+    {
+     "image": "medias/hk-09-scene.jpg",
+     "legende": "Sur scène, au bord de la mer"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "rubrique": "autre",
+   "titre": "Remise des diplômes du Master 2, IREST",
+   "lieu": "Paris",
+   "date": "2025",
+   "texte": "",
+   "couverture": "medias/m2-01-diplome.jpg",
+   "page": "master2-irest.html",
+   "photos": [
+    {
+     "image": "medias/m2-02-amphi.jpg",
+     "legende": "Avec deux camarades de promotion, diplômes en main"
+    },
+    {
+     "image": "medias/m2-03-cour.jpg",
+     "legende": "Dans la cour, en toge et toque"
+    },
+    {
+     "image": "medias/m2-01-diplome.jpg",
+     "legende": "Le rouleau à la main"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "rubrique": "comm",
+   "titre": "Ma première communication, REAF 2026",
+   "lieu": "Campus Condorcet, Aubervilliers",
+   "date": "2026",
+   "texte": "",
+   "couverture": "medias/reaf-03-badge.jpg",
+   "page": "reaf-2026.html",
+   "photos": [
+    {
+     "image": "medias/reaf-01-affiche.jpg",
+     "legende": "9es Rencontres des études africaines en France"
+    },
+    {
+     "image": "medias/reaf-02-ascenseur.jpg",
+     "legende": "En route vers mon atelier"
+    },
+    {
+     "image": "medias/reaf-03-badge.jpg",
+     "legende": "Edem Augustin Awoussa, intervenant"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "rubrique": "colloque",
+   "titre": "Journées thématiques « Altérité »",
+   "lieu": "MSHS, Poitiers",
+   "date": "2026",
+   "texte": "",
+   "couverture": "medias/alt-03-organisateurs.jpg",
+   "page": "alterite-2026.html",
+   "photos": [
+    {
+     "image": "medias/alt-03-organisateurs.jpg",
+     "legende": "Le comité d'organisation, moi en visio en haut de l'écran"
+    },
+    {
+     "image": "medias/alt-02-groupe.jpg",
+     "legende": "Les participants à la MSHS"
+    },
+    {
+     "image": "medias/alt-01-affiche.jpg",
+     "legende": "L'affiche des journées"
+    }
+   ],
+   "videos": []
+  },
+  {
+   "rubrique": "autre",
+   "titre": "La Petite France en podcast, Strasbourg",
+   "lieu": "Strasbourg",
+   "date": "2024",
+   "texte": "",
+   "couverture": "medias/pf-01-pont.jpg",
+   "page": "petite-france.html",
+   "photos": [
+    {
+     "image": "medias/pf-01-pont.jpg",
+     "legende": "Au-dessus de l'Ill, face aux façades de la Petite France"
+    },
+    {
+     "image": "medias/pf-02-camarades.jpg",
+     "legende": "Avec des camarades du master, au bord de l'Ill"
+    },
+    {
+     "image": "medias/pf-03-zix.jpg",
+     "legende": "Au cœur de la Petite France"
+    },
+    {
+     "image": "medias/pf-04-bain.jpg",
+     "legende": "Les grandes maisons à colombages"
+    },
+    {
+     "image": "medias/pf-05-colombages.jpg",
+     "legende": "Une façade de la rue du Bain-aux-Plantes"
+    },
+    {
+     "image": "medias/pf-06-facades.jpg",
+     "legende": "Le long de l'Ill, près d'une passerelle à cadenas"
+    },
+    {
+     "image": "medias/pf-07-passerelle.jpg",
+     "legende": "Au-dessus des écluses de la Petite France"
+    },
+    {
+     "image": "medias/pf-08-terrain.jpg",
+     "legende": "Devant les maisons à colombages"
+    },
+    {
+     "image": "medias/pf-09-reflets.jpg",
+     "legende": "Les eaux calmes de l'Ill"
+    },
+    {
+     "image": "medias/pf-10-quais.jpg",
+     "legende": "L'Ill et ses péniches"
+    },
+    {
+     "image": "medias/pf-11-toits.jpg",
+     "legende": "Vue depuis la cathédrale"
+    },
+    {
+     "image": "medias/pf-12-poteries.jpg",
+     "legende": "Poteries de Soufflenheim, savoir-faire d'Alsace"
+    },
+    {
+     "image": "medias/pf-13-terroir.jpg",
+     "legende": "Une ardoise pleine d'humour"
+    },
+    {
+     "image": "medias/pf-14-selfie.jpg",
+     "legende": "Sur l'Ill, avant de repartir"
+    },
+    {
+     "image": "medias/pf-15-europe.jpg",
+     "legende": "Devant le siège du Conseil de l'Europe"
+    },
+    {
+     "image": "medias/pf-16-visite.jpg",
+     "legende": "Badge de visiteur, 22 mars 2024"
+    }
+   ],
+   "videos": []
+  }
+ ]
 }
