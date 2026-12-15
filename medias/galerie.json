@@ -175,6 +175,22 @@
         }
       ],
       "videos": []
+    },
+    {
+      "rubrique": "autre",
+      "titre": "Hackathon Tech for Tourism, Cannes is Up",
+      "lieu": "Cannes",
+      "date": "2024",
+      "texte": "",
+      "couverture": "/medias/hackathon-cannes-2024.jpg",
+      "page": "hackathon-cannes-2024.html",
+      "photos": [
+        {
+          "image": "/medias/hackathon-cannes-2024.jpg",
+          "legende": "Les participants du hackathon au Palais des Festivals"
+        }
+      ],
+      "videos": []
     }
   ]
 }
