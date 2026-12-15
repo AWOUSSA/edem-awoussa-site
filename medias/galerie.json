@@ -227,6 +227,30 @@
         }
       ],
       "videos": []
+    },
+    {
+      "rubrique": "autre",
+      "titre": "Remise des diplômes du Master 2, IREST",
+      "lieu": "Paris",
+      "date": "2025",
+      "texte": "",
+      "couverture": "/medias/m2-01-diplome.jpg",
+      "page": "master2-irest.html",
+      "photos": [
+        {
+          "image": "/medias/m2-02-amphi.jpg",
+          "legende": "Avec deux camarades de promotion, diplômes en main"
+        },
+        {
+          "image": "/medias/m2-03-cour.jpg",
+          "legende": "Dans la cour, en toge et toque"
+        },
+        {
+          "image": "/medias/m2-01-diplome.jpg",
+          "legende": "Le rouleau à la main"
+        }
+      ],
+      "videos": []
     }
   ]
 }
