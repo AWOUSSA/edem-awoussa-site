@@ -1,3 +1,32 @@
 {
-  "documents": []
+ "documents": [
+  {
+   "cat": "memoire",
+   "titre": "Patrimoine et identité architecturale au Togo : cas du Grand Lomé",
+   "info": "Mémoire de master Tourisme, parcours Gestion et valorisation touristique du patrimoine, IREST, Université Paris 1 Panthéon-Sorbonne, septembre 2025. Sous la direction de Maria Gravari-Barbas.",
+   "resume": [
+    "Ce mémoire explore les dynamiques de préservation et de valorisation du patrimoine architectural dans le Grand Lomé, en mettant en lumière deux expressions emblématiques à savoir le Palais de Lomé, symbole du pouvoir colonial réhabilité en centre culturel, et les maisons afro-brésiliennes, héritages souvent oubliés de l’histoire des Afro-descendants revenus du Brésil au XIXᵉ siècle. À travers ces deux cas, il s’agit de comprendre comment la mémoire bâtie est intégrée ou non dans les politiques patrimoniales et touristiques togolaises. L’étude révèle un traitement inégal. D’un côté, une mise en valeur réussie soutenue par l’État ; de l’autre, une architecture populaire marginalisée, malgré sa forte portée identitaire. L’approche combine analyse documentaire, observations de terrain et entretiens semi-directifs avec différents acteurs. Elle met en évidence les limites du cadre juridique existant, le manque d’inventaire exhaustif et l’absence de stratégie globale de mise en tourisme du patrimoine architectural, notamment celui du Grand Lomé. Ce mémoire souligne l’urgence d’une prise de conscience collective et d’une mobilisation des acteurs publics, privés et communautaires pour une politique patrimoniale inclusive, qui ne relègue pas certains héritages dans l’oubli, mais les considère comme vecteurs d’identité et de développement local."
+   ]
+  },
+  {
+   "cat": "memoire",
+   "titre": "Infrastructures routières, commerciales et développement socioéconomique dans la préfecture de Haho de 1974 à 2020",
+   "info": "Mémoire de master d'histoire, spécialité Histoire contemporaine, patrimoine et civilisation africaine, Université de Lomé, soutenu le 12 janvier 2023. Sous la direction de Koffi Nutefé Tsigbé et de Zokia D'Almeida-Houndedoké.",
+   "resume": [
+    "Ce mémoire étudie le rôle des routes et des marchés dans le développement de la préfecture de Haho, au Togo, entre 1974, année de création de la Société togolaise du coton (SOTOCO), et 2020, année du Programme d'appui aux pistes rurales. Il retrace d'abord l'histoire des routes nationales, des pistes rurales ouvertes par la SOTOCO et des marchés de Notsè, Wahala et Asrama. Il en mesure ensuite les effets sur l'urbanisation, l'habitat, le prix des terrains, les loyers, l'agriculture et le commerce.",
+    "L'étude s'appuie sur des entretiens menés auprès de commerçantes, d'agents de la préfecture et de la mairie, d'agriculteurs et d'habitants, sur des observations de terrain et sur les travaux existants. Elle montre que ces infrastructures, malgré leurs insuffisances, ont été un moteur du développement local. Elle relève aussi leur coût patrimonial : le tracé des routes a entamé la forêt sacrée de Tégbé et effacé une partie de la grande muraille d'Agbogbo."
+   ]
+  },
+  {
+   "cat": "comm",
+   "titre": "Comment écrire la souveraineté et la mémoire en Afrique à travers des architectures marquées par la colonisation ?",
+   "info": "Communication aux 9es Rencontres des études africaines en France (REAF), Campus Condorcet, Aubervilliers, 2026. Atelier « Nouvelles écritures en études africaines », organisé par Camille Evrard et Romain Tiquet.",
+   "resume": [
+    "Comment rendre compte du passé architectural africain autrement que par les mots du colonisateur ? Cette communication explore la possibilité d’une écriture sensible et critique de l’architecture au Togo, à partir de deux lieux emblématiques : la muraille d’Agbogbo, symbole du peuple ewe, et le fort de Bismarckburg, trace matérielle de la domination allemande. En confrontant ces deux architectures, l’étude interroge les tensions entre mémoire, pouvoir et patrimonialisation.",
+    "La démarche s’appuie sur un double dispositif : d’une part, une enquête historique et anthropologique, fondée sur les récits oraux et la documentation coloniale ; d’autre part, une expérimentation d’« écriture visuelle » sous forme de carte sonore, photographique et exposition muséale visant à restituer les voix du terrain et les imaginaires attachés à ces lieux. Cette hybridation cherche à dépasser le récit académique classique pour proposer une forme d’écriture partagée, située et participative.",
+    "Au-delà de la restitution patrimoniale, cette approche engage une réflexion épistémologique sur la production du savoir postcolonial : qui parle, depuis où, et pour qui écrit-on ? En redonnant à l’architecture une valeur de parole, la recherche défend l’idée d’une souveraineté narrative africaine."
+   ],
+   "page": "reaf-2026.html"
+  }
+ ]
 }
