@@ -2,12 +2,12 @@
 (function(){
 const RUB={
  fete:['Fêtes et traditions','#a63d22'],
- terrain:['Terrain','#2e7d5b'],
+ terrain:['Terrain','#0b3d91'],
  stage:['Stages','#0b3d91'],
- colloque:['Colloques','#b5730f'],
- comm:['Communications','#5b2a86'],
- patrimoine:['Patrimoine','#1565c0'],
- autre:['Autres moments','#6b5446']
+ colloque:['Colloques','#0b3d91'],
+ comm:['Communications','#0b3d91'],
+ patrimoine:['Patrimoine','#0b3d91'],
+ autre:['Autres moments','#0b3d91']
 };
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const yt=u=>{const m=String(u||'').match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?(?:.*&)?v=|shorts\/|embed\/|live\/))([\w-]{11})/);return m?m[1]:null};
@@ -19,7 +19,7 @@ const cover=a=>{if(a.couverture)return a.couverture;const p=photos(a);if(p.lengt
 const css=`
 .gtabs{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 24px}
 .gtabs button{font:inherit;font-size:15px;font-weight:600;min-height:42px;padding:0 16px;border-radius:99px;border:2px solid #c9dcf3;background:#fff;color:#0b3d91;cursor:pointer}
-.gtabs button[aria-pressed=true]{background:linear-gradient(120deg,#1565c0,#5b2a86 55%,#a63d22);color:#fff;border-color:transparent}
+.gtabs button[aria-pressed=true]{background:#0b3d91;color:#fff;border-color:transparent}
 .gtabs small{opacity:.75;margin-left:4px}
 .ggrid{margin-top:18px;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}
 .galb{position:relative;display:block;width:100%;text-align:left;font:inherit;color:inherit;padding:0;border:0;border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 6px 24px #0b3d9118;cursor:pointer;transition:transform .25s,box-shadow .25s}
