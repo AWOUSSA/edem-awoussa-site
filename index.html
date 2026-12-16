@@ -244,7 +244,30 @@ svg.globe{overflow:visible}.globe .orb{animation:orb 20s linear infinite}@keyfra
 .eras a:nth-child(1){--c:#e8a77a!important}.eras a:nth-child(2){--c:#d9c7a3!important}.eras a:nth-child(3){--c:#f2b632!important}
 @media(max-width:820px){.gwrap{width:46%;right:0}}
 </style>
+<style id="edge-css">
+/* globe + soleil dans le coin, à moitié hors champ */
+.hero .gwrap{position:absolute!important;width:clamp(150px,17vw,230px)!important;right:-46px!important;top:-40px!important;left:auto!important;z-index:0!important}
+.hero .gwrap .gsun{inset:-90%}
+/* photos plus petites */
+.prints{height:clamp(300px,34vw,440px)!important;width:86%;margin-left:auto}
+.p1{width:56%!important;top:14%!important}
+.p2{width:42%!important}
+/* nom vertical sur le bord gauche */
+.hero h1{position:absolute;left:clamp(6px,1.4vw,22px);top:clamp(36px,4vw,60px);margin:0!important;writing-mode:vertical-rl;transform:rotate(180deg);white-space:nowrap;font-size:clamp(26px,2.9vw,40px)!important;letter-spacing:.08em!important;line-height:1!important;color:#fff;opacity:.92;z-index:2}
+.hero .w{padding-left:clamp(64px,7vw,110px)!important}
+@media(max-width:820px){
+.hero h1{position:static;writing-mode:horizontal-tb;transform:none;font-size:38px!important;letter-spacing:0!important;margin:0 0 .4em!important;white-space:normal}
+.hero .w{padding-left:clamp(16px,4vw,40px)!important}
+.hero .gwrap{width:120px!important;right:-30px!important;top:-26px!important}
+.prints{width:100%}
+}
+</style>
 <header class="hero"><div class="slides" aria-hidden="true"><img src="muraille.jpg" alt=""><img src="bismarckburg.jpg" alt=""><img src="muraille-detail.jpg" alt=""><img src="bg-independance.jpg" alt=""><img src="bg-palais-lome.jpg" alt=""><img src="bg-grottes-nok.jpg" alt=""><img src="bg-lac-togo.jpg" alt=""></div><div class="w">
+<div class="gwrap" aria-hidden="true"><div class="gsun"></div><svg class="globe" viewBox="0 0 400 400" aria-hidden="true"><defs><radialGradient id="gs" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#3d5f93"/><stop offset=".5" stop-color="#1d3a6b"/><stop offset="1" stop-color="#0d2247"/></radialGradient></defs>
+<circle cx="200" cy="200" r="180" fill="url(#gs)"/><ellipse class="orb" cx="200" cy="200" rx="196" ry="60" fill="none" stroke="#f2b632" stroke-width="2" stroke-dasharray="6 10" transform="rotate(-18 200 200)"/>
+<g fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1.5"><ellipse cx="200" cy="200" rx="180" ry="60"/><ellipse cx="200" cy="200" rx="180" ry="120"/><line x1="20" y1="200" x2="380" y2="200"/><g class="mer"><ellipse cx="200" cy="200" rx="60" ry="180"/><ellipse cx="200" cy="200" rx="120" ry="180"/><line x1="200" y1="20" x2="200" y2="380"/></g></g>
+<ellipse cx="140" cy="110" rx="70" ry="38" fill="#fff" opacity=".1" transform="rotate(-30 140 110)"/>
+<g transform="translate(196 218)"><circle r="16" fill="#a63d22" opacity=".3"><animate attributeName="r" values="8;22;8" dur="2.4s" repeatCount="indefinite"/></circle><circle r="7" fill="#f2b632" stroke="#fff" stroke-width="2"/><text x="14" y="-10" fill="#fff" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="20">Togo</text></g></svg></div>
 <div class="txt">
 <blockquote class="prov">« Chaque génération doit, dans une relative opacité, découvrir sa mission, la remplir ou la trahir. »<cite>Frantz Fanon, <i>Les Damnés de la terre</i>, 1961</cite><span class="moi">La mienne, je l'ai découverte et je dois la remplir pleinement. Le jugement, je le laisse à l'histoire.</span></blockquote>
 <p class="role">Doctorant en histoire contemporaine au CRIHAM, Université de Poitiers, en codirection avec l'Université de Lomé</p>
@@ -253,11 +276,6 @@ svg.globe{overflow:visible}.globe .orb{animation:orb 20s linear infinite}@keyfra
 <div class="cta"><a class="btn f" href="#these">Découvrir la thèse</a><a class="btn" href="#contact">Me contacter</a></div>
 </div>
 <div class="prints">
-<div class="gwrap" aria-hidden="true"><div class="gsun"></div><svg class="globe" viewBox="0 0 400 400" aria-hidden="true"><defs><radialGradient id="gs" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#3d5f93"/><stop offset=".5" stop-color="#1d3a6b"/><stop offset="1" stop-color="#0d2247"/></radialGradient></defs>
-<circle cx="200" cy="200" r="180" fill="url(#gs)"/><ellipse class="orb" cx="200" cy="200" rx="196" ry="60" fill="none" stroke="#f2b632" stroke-width="2" stroke-dasharray="6 10" transform="rotate(-18 200 200)"/>
-<g fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1.5"><ellipse cx="200" cy="200" rx="180" ry="60"/><ellipse cx="200" cy="200" rx="180" ry="120"/><line x1="20" y1="200" x2="380" y2="200"/><g class="mer"><ellipse cx="200" cy="200" rx="60" ry="180"/><ellipse cx="200" cy="200" rx="120" ry="180"/><line x1="200" y1="20" x2="200" y2="380"/></g></g>
-<ellipse cx="140" cy="110" rx="70" ry="38" fill="#fff" opacity=".1" transform="rotate(-30 140 110)"/>
-<g transform="translate(196 218)"><circle r="16" fill="#a63d22" opacity=".3"><animate attributeName="r" values="8;22;8" dur="2.4s" repeatCount="indefinite"/></circle><circle r="7" fill="#f2b632" stroke="#fff" stroke-width="2"/><text x="14" y="-10" fill="#fff" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="20">Togo</text></g></svg></div>
 <figure class="print p1"><img src="muraille.jpg" alt="Pan de la muraille de Notsè en terre, protégé par un abri à toiture métallique"><figcaption><b>Précolonial</b>La muraille de Notsè</figcaption></figure>
 <figure class="print p2"><img src="bismarckburg.jpg" alt="Photographie d'archives sépia : bâtiment sur pilotis à toit de chaume, un homme debout devant"><figcaption><b>Colonial</b>Bismarckburg, vers 1890</figcaption></figure>
 </div>
