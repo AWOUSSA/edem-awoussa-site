@@ -202,7 +202,7 @@ nav .scroll a:hover,nav .scroll a.on{background:#ffffff1f}
 .prov{color:#dbe7fb}
 .prov cite{display:block;font-style:normal;font-size:15px;font-weight:600;margin-top:8px;color:#f2b632}
 .prints{position:relative;height:clamp(400px,48vw,600px)}
-.globe{position:absolute;width:70%;right:-2%;top:-4%;z-index:0;filter:drop-shadow(0 0 48px #4da3ff88);-webkit-box-reflect:below -6px linear-gradient(transparent 70%,#ffffff55);animation:flot 7s ease-in-out infinite}
+.globe{position:absolute;width:40%;right:2%;top:0;z-index:0;filter:drop-shadow(0 6px 18px #0006);animation:flot 7s ease-in-out infinite}
 svg.globe{overflow:visible}.globe .orb{animation:orb 20s linear infinite}@keyframes orb{to{stroke-dashoffset:-320}}
 @keyframes flot{50%{transform:translateY(-10px)}}
 .globe .mer{animation:spin 14s linear infinite;transform-origin:200px 200px}
@@ -234,6 +234,19 @@ svg.globe{overflow:visible}.globe .orb{animation:orb 20s linear infinite}@keyfra
 .eras span{color:var(--soft);font-size:15px}
 @media(max-width:820px){.hero .w{grid-template-columns:1fr}.eras{grid-template-columns:1fr}.eras a{border-left:0;border-top:1px solid var(--line);padding-left:0}.eras a:first-child{border-top:0}}
 </style>
+<style id="hero-css">
+.sun{width:min(620px,80vw)!important;right:-210px!important;top:-260px!important;opacity:.75}
+.globe{width:40%!important;right:2%!important;top:0!important;filter:drop-shadow(0 6px 18px #0006)!important;-webkit-box-reflect:none!important}
+.prints{height:clamp(380px,44vw,560px)!important}
+.p1{top:18%!important}
+.nametag{position:absolute;left:4%;top:2%;z-index:3;background:#fbf6ea;color:#2b211b;padding:10px 16px 11px;border-radius:3px;box-shadow:0 10px 24px #0005;transform:rotate(-3deg);border-left:5px solid #a63d22;animation:in1 1s .1s both}
+.nametag::before{content:"";position:absolute;top:-9px;left:50%;width:70px;height:18px;margin-left:-35px;background:#f2b632;opacity:.8;transform:rotate(2deg)}
+.nametag b{display:block;font-size:clamp(17px,1.8vw,21px);font-weight:700;line-height:1.2}
+.nametag span{display:block;font-size:14px;color:#6b5646;margin-top:2px}
+.print figcaption b{background:#a63d22!important;flex:none}
+.eras a:nth-child(1){--c:#e8a77a!important}.eras a:nth-child(2){--c:#d9c7a3!important}.eras a:nth-child(3){--c:#f2b632!important}
+@media(max-width:820px){.globe{width:46%!important;right:0!important}.nametag{left:2%;top:0}.p1{top:22%!important}}
+</style>
 <header class="hero"><div class="slides" aria-hidden="true"><img src="muraille.jpg" alt=""><img src="bismarckburg.jpg" alt=""><img src="muraille-detail.jpg" alt=""><img src="bg-independance.jpg" alt=""><img src="bg-palais-lome.jpg" alt=""><img src="bg-grottes-nok.jpg" alt=""><img src="bg-lac-togo.jpg" alt=""></div><div class="sun" aria-hidden="true"></div><div class="w">
 <div class="txt">
 <blockquote class="prov">« Tant que les lions n'auront pas leurs historiens, les histoires de chasse glorifieront toujours le chasseur. »<cite>Proverbe africain</cite></blockquote>
@@ -243,11 +256,12 @@ svg.globe{overflow:visible}.globe .orb{animation:orb 20s linear infinite}@keyfra
 <div class="cta"><a class="btn f" href="#these">Découvrir la thèse</a><a class="btn" href="#contact">Me contacter</a></div>
 </div>
 <div class="prints">
-<svg class="globe" viewBox="0 0 400 400" aria-hidden="true"><defs><radialGradient id="gs" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#8cc4ff"/><stop offset=".45" stop-color="#2f80e0"/><stop offset="1" stop-color="#0b3d91"/></radialGradient></defs>
+<svg class="globe" viewBox="0 0 400 400" aria-hidden="true"><defs><radialGradient id="gs" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#3d5f93"/><stop offset=".5" stop-color="#1d3a6b"/><stop offset="1" stop-color="#0d2247"/></radialGradient></defs>
 <circle cx="200" cy="200" r="180" fill="url(#gs)"/><ellipse class="orb" cx="200" cy="200" rx="196" ry="60" fill="none" stroke="#f2b632" stroke-width="2" stroke-dasharray="6 10" transform="rotate(-18 200 200)"/>
 <g fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1.5"><ellipse cx="200" cy="200" rx="180" ry="60"/><ellipse cx="200" cy="200" rx="180" ry="120"/><line x1="20" y1="200" x2="380" y2="200"/><g class="mer"><ellipse cx="200" cy="200" rx="60" ry="180"/><ellipse cx="200" cy="200" rx="120" ry="180"/><line x1="200" y1="20" x2="200" y2="380"/></g></g>
-<ellipse cx="140" cy="110" rx="70" ry="38" fill="#fff" opacity=".28" transform="rotate(-30 140 110)"/>
+<ellipse cx="140" cy="110" rx="70" ry="38" fill="#fff" opacity=".1" transform="rotate(-30 140 110)"/>
 <g transform="translate(196 218)"><circle r="16" fill="#a63d22" opacity=".3"><animate attributeName="r" values="8;22;8" dur="2.4s" repeatCount="indefinite"/></circle><circle r="7" fill="#f2b632" stroke="#fff" stroke-width="2"/><text x="14" y="-10" fill="#fff" font-family="Fraunces,Georgia,serif" font-weight="800" font-size="20">Togo</text></g></svg>
+<div class="nametag" aria-hidden="true"><b>Edem Augustin Awoussa</b><span>Doctorant en histoire contemporaine</span></div>
 <figure class="print p1"><img src="muraille.jpg" alt="Pan de la muraille de Notsè en terre, protégé par un abri à toiture métallique"><figcaption><b>Précolonial</b>La muraille de Notsè</figcaption></figure>
 <figure class="print p2"><img src="bismarckburg.jpg" alt="Photographie d'archives sépia : bâtiment sur pilotis à toit de chaume, un homme debout devant"><figcaption><b>Colonial</b>Bismarckburg, vers 1890</figcaption></figure>
 </div>
