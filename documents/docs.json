@@ -1,6 +1,20 @@
 {
  "documents": [
   {
+   "cat": "these",
+   "titre": "Architecture et souveraineté au Togo : étude croisée de la muraille d'Agbogbo et du fort de Bismarckburg, entre mémoire et patrimonialisation (1884-2026)",
+   "info": "Thèse de doctorat en cours, Histoire et civilisations : mondes modernes, arts. Université de Poitiers, CRIHAM, École doctorale Humanités, inscription le 29 octobre 2025. Sous la direction d'Éric Kocher-Marboeuf et de Joseph Koffi Nutefé Tsigbé (Université de Lomé).",
+   "logo": "logo-poitiers.png",
+   "logoAlt": "Université de Poitiers",
+   "resume": [
+    "Au cœur du Togo se dressent, à deux siècles d'écart, deux architectures que tout oppose, mais qui soulèvent pourtant une même interrogation. D'un côté, la muraille d'Agbogbo, imposant rempart de terre érigé par le peuple éwé entre les XVIᵉ et XVIIᵉ siècles sous le règne du roi Agokoli Ier, à Notsé ; de l'autre, Bismarckburg, fort de pierre fondé en juin 1888 par l'administration coloniale allemande dans les monts de l'Adélé. La première a traversé les siècles pour devenir un haut lieu de mémoire et de tourisme culturel ; le second a presque disparu, progressivement englouti par la forêt. Ce contraste constitue le point de départ de cette recherche, qui s'interroge sur une question centrale : comment l'architecture matérialise-t-elle la souveraineté, qu'elle soit endogène, comme celle du royaume éwé, ou exogène, comme celle imposée par la colonisation allemande ?",
+    "Mobilisant une approche pluridisciplinaire à la croisée de l'histoire, de l'anthropologie politique, des études patrimoniales et des recherches sur le tourisme culturel, cette thèse analyse la manière dont ces deux architectures, au-delà de leurs fonctions respectives, traduisent des logiques de contrôle territorial, d'organisation de l'espace, de mise en scène du pouvoir et de légitimation politique. Elle retrace, de 1884 à 2026, les processus de construction, de confrontation, de négociation et de réappropriation de cette souveraineté architecturale, depuis l'instauration du protectorat allemand jusqu'aux politiques contemporaines de patrimonialisation.",
+    "L'objectif est de comprendre pourquoi ces deux sites connaissent aujourd'hui des trajectoires patrimoniales contrastées : la muraille d'Agbogbo, valorisée notamment à travers le festival Agbogbo-za et portée par une dynamique de reconnaissance internationale, et Bismarckburg, dont les vestiges demeurent largement méconnus malgré un potentiel historique, patrimonial et écotouristique important. En mettant en regard ces deux héritages, cette recherche montre comment les architectures du pouvoir participent, au-delà de leur matérialité, à la construction de la mémoire collective, aux débats sur le patrimoine et à la redéfinition de l'identité nationale togolaise dans le contexte contemporain."
+   ],
+   "lien": "https://theses.fr/s425228",
+   "lienTxt": "Voir sur theses.fr"
+  },
+  {
    "cat": "memoire",
    "titre": "Patrimoine et identité architecturale au Togo : cas du Grand Lomé",
    "info": "Mémoire de master Tourisme, parcours Gestion et valorisation touristique du patrimoine, IREST, Université Paris 1 Panthéon-Sorbonne, septembre 2025. Sous la direction de Maria Gravari-Barbas.",
